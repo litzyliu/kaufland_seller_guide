@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>卖家入驻完整指南</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>:root { --red: #C8102E; --red-deep: #C0392B; --navy: #1A3D6B; --text: #2D2D2D; --text-2: #555555; --text-3: #666666; --text-4: #888888; --text-5: #AAAAAA; --green: #27AE60; --green-bg: #E8F5E9; --blue-bg: #EEF4FB; --blue-icon: #21A1E0; --orange: #F39C12; --yellow-bg: #FFF8E1; --zebra: #FAFAFA; --rowline: #E8E8E8; --card-zebra: #F0F0F0; --basic-border: #DDDDDD; --basic-header: #F5F5F5; --bullet: #505050; --cover-bg: #F4F6F9; --chips-bg: #F0F4F8; --chips-text: #204070; --mk-green: #43B976; --group-color:#444444; --margin: 62pt; --content: 471pt; --ptop: 59pt; --sans: 'Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Droid Sans',sans-serif; --serif: 'Georgia','Times New Roman','Songti SC','STSong',serif; } @page { size: 210mm 297mm; margin: 62pt 62pt 70pt; } html, body { margin: 0; padding: 0; background: #fff; } body { font-family: var(--sans); color: var(--text); font-size: 10.5pt; line-height: 1.65; } .cover { width: 210mm; height: 297mm; background: #fff; padding: 57pt 62pt 0; box-sizing: border-box; } .cover-card { width: 471pt; height: 707pt; background: var(--cover-bg); display: flex; flex-direction: column; align-items: center; padding-top: 101pt; box-sizing: border-box; position: relative; } .cover-bar-top { width: 300pt; height: 6pt; background: var(--red); margin-top: 0; } .cover-title { font-family: var(--serif); font-size: 26pt; font-weight: 800; color: var(--red); text-align: center; line-height: 1.05; margin: 79pt 0 0 0; } .cover-rule { width: 300pt; height: 2pt; background: var(--red); margin: 5.8pt 0 0 0; } .cover-subtitle { font-size: 14pt; color: var(--text-2); text-align: center; line-height: 1.1; margin: 6.4pt 0 0 0; position: relative; } .cover-subtitle::before { content: ''; position: absolute; right: 100%; margin-right: 12pt; top: 50%; transform: translateY(-50%); width: 2.5pt; height: 22pt; background: var(--red); } .cover-intro { font-size: 11pt; color: var(--text-3); text-align: center; line-height: 1.7; max-width: 345pt; margin: 86.7pt 0 0 0; } .cover-meta { font-size: 9pt; color: var(--text-5); text-align: center; margin: 73.7pt 0 0 0; } .cover-bar-bottom { width: 300pt; height: 3pt; background: var(--red); position: absolute; top: 604pt; left: 50%; transform: translateX(-50%); margin: 0; } .body { padding: 0; } h2.section { font-size: 18pt; font-weight: bold; color: var(--red); margin: 0; line-height: 1.45; break-before: page; break-after: avoid; } h2.section.samepage { break-before: auto; } .section-rule { height: 2pt; background: var(--red); margin: 4pt 0 15pt 0; } h3.sub { display: flex; align-items: center; margin: 0 0 12pt; break-after: avoid; } .sub-bar { flex: 0 0 2.5pt; width: 2.5pt; height: 22pt; background: var(--red); margin-right: 6pt; } .sub-text { font-size: 13pt; font-weight: bold; color: var(--navy); } p { margin: 0 0 10pt; text-align: left; } p:last-child { margin-bottom: 0; } ul { margin: 0 0 12pt; padding-left: 14pt; } ul li { list-style: none; position: relative; margin-bottom: 6pt; font-size: 9.5pt; color: var(--bullet); line-height: 1.6; } ul li::before { content: '•'; position: absolute; left: -11pt; } .group-label { font-size: 10pt; font-weight: bold; color: var(--group-color); margin: 8pt 0 6pt; letter-spacing: 0.3pt; } table { width: 100%; margin: 0 0 16pt; border-collapse: separate; border-spacing: 0; table-layout: fixed; break-inside: avoid; } thead th { background: var(--red); color: #fff; font-size: 9pt; font-weight: bold; text-align: left; padding: 6.5pt 8pt; border-radius: 0; vertical-align: middle; } thead th:first-child { border-radius: 5pt 0 0 0; } thead th:last-child { border-radius: 0 5pt 0 0; } tbody td { font-size: 9.5pt; color: var(--text); padding: 5.5pt 8pt; border-bottom: 0.5pt solid var(--rowline); vertical-align: middle; } tbody tr:nth-child(odd) { background: #fff; } tbody tr:nth-child(even) { background: var(--zebra); } .ck { color: var(--green); font-weight: bold; } .mk { color: var(--green); font-weight: bold; font-size: 7pt; } .cx { color: var(--red-deep); font-weight: bold; font-size: 7pt; } .dash { color: var(--text-4); } .callout { margin: 0 0 16pt; padding: 12pt 16pt 11pt; border-left: 2.5pt solid; break-inside: avoid; } .callout.tip { background: var(--green-bg); border-color: var(--green); } .callout.info { background: var(--blue-bg); border-color: var(--navy); } .callout.warning { background: var(--yellow-bg); border-color: var(--orange); } .callout-title { font-size: 10.5pt; font-weight: bold; color: var(--text); margin-bottom: 4pt; } .callout-body { font-size: 9.5pt; color: var(--text); line-height: 1.6; } .callout-body p { margin: 0 0 4pt; font-size: 9.5pt; } .callout-body p:last-child { margin-bottom: 0; } .callout-icon { margin-right: 4pt; } .callout-icon.info-i { color: var(--blue-icon); font-style: normal; font-weight: bold; } .step { display: flex; margin-bottom: 15pt; break-inside: avoid; } .step:last-child { margin-bottom: 0; } .step-num { flex: 0 0 20pt; width: 20pt; height: 20pt; background: var(--red); color: #fff; border-radius: 4pt; display: flex; align-items: center; justify-content: center; font-size: 11pt; font-weight: bold; margin: 1pt 10pt 0 0; } .step-title { font-size: 10.5pt; font-weight: bold; color: var(--navy); line-height: 1.2; } .step-desc { font-size: 9.5pt; color: var(--bullet); margin-top: 1pt; line-height: 1.35; } .chips { margin: 0 0 12pt; } .chip { display: inline-block; background: var(--chips-bg); color: var(--chips-text); font-size: 9.5pt; padding: 5.5pt 9pt; border-radius: 4pt; margin: 0 6pt 6pt 0; } .compare { display: flex; gap: 11pt; margin: 0 0 16pt; break-inside: avoid; } .card { flex: 1 1 0; min-width: 0; border: 2pt solid var(--basic-border); border-radius: 5pt; overflow: hidden; } .card.plus { border-color: var(--red); } .card-head { background: var(--basic-header); padding: 7pt 10pt; font-size: 10.5pt; font-weight: bold; color: #333; display: flex; align-items: center; gap: 4pt; } .card.plus .card-head { background: var(--red); color: #fff; } .card-price { font-size: 14pt; font-weight: bold; color: var(--navy); padding: 8pt 10pt 7pt; } .card-note { font-size: 9pt; color: var(--text-3); font-weight: normal; padding: 0 10pt 6pt; } .card.plus .card-price { color: var(--red); } .card-feat { padding: 3pt 10pt; font-size: 9.5pt; line-height: 1.4; color: var(--text); } .card-feat:last-child { padding-bottom: 12pt; } .card-feat .dash { color: var(--text-4); } .card .mk { color: var(--mk-green); } .toc-page { min-height: calc(297mm - 132pt); padding: 0; break-after: page; } .toc-title { font-size: 18pt; font-weight: bold; color: var(--red); margin: 0; line-height: 1.35; } .toc-rule { height: 2pt; background: var(--red); margin: 4pt 0 10pt; } .toc-item { display: flex; justify-content: space-between; align-items: baseline; font-size: 11pt; font-weight: bold; color: var(--text); line-height: 2.3; } .toc-item.sub { font-size: 10pt; font-weight: normal; color: var(--group-color); padding-left: 24pt; line-height: 2.4; } .toc-item + .toc-item:not(.sub) { margin-top: 9pt; } .toc-pg { color: var(--text-4); font-size: 9.5pt; } .keep { break-inside: avoid; } .cover-intro { margin-bottom: 10pt; } .cover-signature { width: 122pt; margin: 6pt auto 8pt; color: var(--red); } .cover-signature svg { display: block; width: 100%; height: auto; } .cover-author { font-size: 9.5pt; color: var(--text-4); text-align: center; margin-bottom: 8pt; } .cover-meta { margin-top: 6pt; } .pagebreak { break-before: page; } @media screen { html { background: #d8d8d8; } body { transform: scale(0.75); transform-origin: top left; width: 133.33%; } } .pb-watermark{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;}.pb-watermark span{position:absolute;transform:rotate(-28deg);transform-origin:0 0;font-family:'PingFang SC','Noto Sans SC',sans-serif;font-size:11pt;color:#555555;opacity:0.02;white-space:nowrap;}.cover{position:relative;}.cover>.pb-watermark{position:absolute;}</style>
+<style>.interactive { scroll-behavior: smooth; background: #E8EBEF; padding: 20pt 0 48pt; } .palettebook-sheets { display: block; } .page { width: 210mm; height: 297mm; padding: 62pt 62pt 70pt; box-sizing: border-box; background: #fff; position: relative; margin: 0 auto 16pt; box-shadow: 0 2pt 10pt rgba(0, 0, 0, .12); } .page::after { content: attr(data-page); position: absolute; bottom: 30pt; left: 50%; transform: translateX(-50%); font-size: 9pt; color: #888; } .interactive .cover { box-shadow: 0 2pt 10pt rgba(0, 0, 0, .12); margin: 0 auto 16pt; } #palettebook-pages { width: calc(210mm - 124pt); margin: 0 auto; } .page .pb-watermark { position: absolute; } h2.section, h3.sub, .callout, .keep, .compare { scroll-margin-top: 16pt; } .toc-item { text-decoration: none; color: inherit; cursor: pointer; border-radius: 3pt; padding: 1pt 6pt; margin: 0 -6pt; transition: background .15s ease, color .15s ease; } .toc-item:hover { background: #F5F7FA; } .toc-item.active { color: var(--red); } .toc-item.active .toc-pg { color: var(--red); } tbody tr { transition: background .12s ease; } tbody tr:hover td { background: #F2F6FB !important; } .callout { transition: transform .15s ease, box-shadow .15s ease; } .callout:hover { transform: translateY(-1pt); box-shadow: 0 3pt 10pt rgba(0, 0, 0, .07); } .card { transition: transform .18s ease, box-shadow .18s ease; } .card:hover { transform: translateY(-2pt); box-shadow: 0 6pt 16pt rgba(0, 0, 0, .12); } .chip { transition: background .15s ease; cursor: default; } .chip:hover { background: #E4ECF6; } .step-num { transition: transform .15s ease; } .step:hover .step-num { transform: scale(1.12); } h2.section, h3.sub { position: relative; } .anchor-link { position: absolute; right: -26pt; top: 50%; transform: translateY(-50%); opacity: 0; font-size: 11pt; font-weight: normal; color: #B0B0B0; text-decoration: none; cursor: pointer; transition: opacity .15s ease, color .15s ease; } h2.section:hover .anchor-link, h3.sub:hover .anchor-link { opacity: 1; } .anchor-link:hover { color: var(--red); } .lang-switch { position: fixed; top: 14pt; right: 14pt; z-index: 93; display: flex; gap: 3pt; background: #fff; border: 1pt solid #E2E6EC; border-radius: 4pt; padding: 3pt; box-shadow: 0 2pt 8pt rgba(0, 0, 0, .10); } .lang-switch button { border: none; background: none; cursor: pointer; font-size: 9.5pt; font-family: var(--sans); padding: 3pt 10pt; border-radius: 3pt; color: #555; transition: background .15s ease, color .15s ease; } .lang-switch button:hover { background: #F2F4F7; } .lang-switch button.active { background: var(--red); color: #fff; } .lang[style*="display: none"] { display: none !important; } .progress-bar { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: var(--red); z-index: 100; transition: width .1s linear; } .fab-stack { position: fixed; right: 18pt; bottom: 18pt; z-index: 90; display: flex; flex-direction: column; gap: 8pt; } .fab { width: 42pt; height: 42pt; border-radius: 50%; background: #fff; border: 1pt solid #E2E6EC; box-shadow: 0 2pt 8pt rgba(0, 0, 0, .12); cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 15pt; line-height: 1; position: relative; transition: transform .15s ease, box-shadow .15s ease; user-select: none; } .fab:hover { transform: translateY(-1pt); box-shadow: 0 4pt 12pt rgba(0, 0, 0, .18); } .fab-label { position: absolute; right: 50pt; white-space: nowrap; font-size: 9pt; color: #555; background: #fff; padding: 3pt 8pt; border-radius: 3pt; border: 1pt solid #E2E6EC; opacity: 0; pointer-events: none; transition: opacity .15s ease; } .fab:hover .fab-label { opacity: 1; } .toc-panel { position: fixed; top: 0; right: 0; height: 100%; width: 280pt; background: #fff; box-shadow: -4pt 0 18pt rgba(0, 0, 0, .14); transform: translateX(105%); transition: transform .25s ease; z-index: 95; overflow-y: auto; padding: 22pt 16pt; box-sizing: border-box; } .toc-panel.open { transform: translateX(0); } .toc-panel h4 { font-size: 13pt; color: var(--red); margin: 0 0 4pt; display: flex; justify-content: space-between; align-items: center; } .toc-panel .toc-close { cursor: pointer; color: #999; font-size: 14pt; border: none; background: none; } .toc-panel a { display: flex; justify-content: space-between; align-items: baseline; text-decoration: none; color: #1A1A1A; font-size: 11pt; font-weight: bold; line-height: 2.1; border-radius: 3pt; padding: 0 6pt; margin: 0 -6pt; transition: background .15s ease, color .15s ease; } .toc-panel a.sub { font-size: 10pt; font-weight: normal; color: #444; padding-left: 24pt; } .toc-panel a:hover { background: #F5F7FA; } .toc-panel a.active { color: var(--red); } .toc-panel a.active .toc-pg { color: var(--red); } .toc-panel .toc-pg { font-size: 9pt; color: var(--text-4); } .panel-mask { position: fixed; inset: 0; background: rgba(0, 0, 0, .25); opacity: 0; pointer-events: none; transition: opacity .2s ease; z-index: 94; } .panel-mask.open { opacity: 1; pointer-events: auto; } @media screen { body:has(> .interactive) { transform: none !important; width: auto !important; } } @media print { .lang-switch, .progress-bar, .fab-stack, .toc-panel, .panel-mask, .anchor-link { display: none !important; } .interactive { scroll-behavior: auto; background: #fff; padding: 0; } #palettebook-pages { display: none !important; } .palettebook-sheets { display: block; } .page, .interactive .cover { box-shadow: none; margin: 0; break-after: page; } a { text-decoration: none; color: inherit; } }</style>
+</head>
+<body>
+<div class="interactive">
+<div class="lang-switch"><button data-lang="zh" class="active">中文</button><button data-lang="en" class="">EN</button><button data-lang="de" class="">DE</button></div>
+<div class="lang lang-zh"><div class="cover">
+  <div class="pb-watermark" aria-hidden="true"><span style="left:8%;top:6%">Litzy · PBLK-20260812-3933</span><span style="left:32%;top:6%">Litzy · PBLK-20260812-3933</span><span style="left:56%;top:6%">Litzy · PBLK-20260812-3933</span><span style="left:80%;top:6%">Litzy · PBLK-20260812-3933</span><span style="left:20%;top:38%">Litzy · PBLK-20260812-3933</span><span style="left:44%;top:38%">Litzy · PBLK-20260812-3933</span><span style="left:68%;top:38%">Litzy · PBLK-20260812-3933</span><span style="left:92%;top:38%">Litzy · PBLK-20260812-3933</span><span style="left:8%;top:70%">Litzy · PBLK-20260812-3933</span><span style="left:32%;top:70%">Litzy · PBLK-20260812-3933</span><span style="left:56%;top:70%">Litzy · PBLK-20260812-3933</span><span style="left:80%;top:70%">Litzy · PBLK-20260812-3933</span></div>
+  <div class="cover-card">
+    <div class="cover-bar-top"></div>
+    <div class="cover-title">Kaufland Global<br>Marketplace</div>
+    <div class="cover-rule"></div>
+    <div class="cover-subtitle">卖家入驻完整指南</div>
+    <div class="cover-intro">本指南涵盖从选择套餐、创建账号、填写公司信息、上传文件<br>到审核提交的全部流程，<br>适用于自然人及法人卖家，帮助您顺利入驻欧洲最大跨境电商<br>平台之一。</div>
+    <div class="cover-signature"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 62" fill="none">
+  <!-- palettebook 手写签名：Litzy（脚本字体 + 手绘回环弧线），fill=currentColor 跟随色系 -->
+  <g transform="rotate(-5 120 31)">
+    <text x="2" y="40"
+      font-family="'Snell Roundhand','Bradley Hand','Dancing Script','Segoe Script','Kaiti SC','STKaiti',cursive"
+      font-size="40" font-style="italic" fill="currentColor">Litzy</text>
+    <path d="M10,47 C 55,54 140,42 216,47 C 226,47.6 233,44.5 236,40"
+      stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+  </g>
+</svg>
+</div>
+    <div class="cover-author">作者：Litzy</div>
+    <div class="cover-meta">适用版本：Plus 套餐 &amp; Basic 套餐 · 语言：简体中文 · 文档类型：操作指南</div>
+    <div class="cover-bar-bottom"></div>
+  </div>
+</div><div id="palettebook-pages-zh"><div class="toc-page-start"><div class="toc-title">目录</div><div class="toc-rule"></div></div>
+<a class="toc-item" href="#zh-sec-0" data-anchor="zh-sec-0"><span>一、平台简介</span><span class="toc-pg">4</span></a>
+<a class="toc-item" href="#zh-sec-1" data-anchor="zh-sec-1"><span>二、套餐选择：Plus vs Basic</span><span class="toc-pg">4</span></a>
+<a class="toc-item sub" href="#zh-sub-0" data-anchor="zh-sub-0"><span>2.1 价格对比</span><span class="toc-pg">4</span></a>
+<a class="toc-item sub" href="#zh-sub-1" data-anchor="zh-sub-1"><span>2.2 功能对比一览</span><span class="toc-pg">5</span></a>
+<a class="toc-item sub" href="#zh-sub-2" data-anchor="zh-sub-2"><span>2.3 选择建议</span><span class="toc-pg">5</span></a>
+<a class="toc-item" href="#zh-sec-2" data-anchor="zh-sec-2"><span>三、注册流程总览</span><span class="toc-pg">6</span></a>
+<a class="toc-item" href="#zh-sec-3" data-anchor="zh-sec-3"><span>四、第1步：Mein Account（创建账号）</span><span class="toc-pg">7</span></a>
+<a class="toc-item sub" href="#zh-sub-3" data-anchor="zh-sub-3"><span>4.1 基本信息与密码要求</span><span class="toc-pg">7</span></a>
+<a class="toc-item sub" href="#zh-sub-4" data-anchor="zh-sub-4"><span>4.2 必须勾选的条款</span><span class="toc-pg">7</span></a>
+<a class="toc-item sub" href="#zh-sub-5" data-anchor="zh-sub-5"><span>4.3 账号设置页面</span><span class="toc-pg">8</span></a>
+<a class="toc-item" href="#zh-sec-4" data-anchor="zh-sec-4"><span>五、第2步：Unternehmensangaben</span><span class="toc-pg">9</span></a>
+<a class="toc-item sub" href="#zh-sub-6" data-anchor="zh-sub-6"><span>5.1 企业类型</span><span class="toc-pg">9</span></a>
+<a class="toc-item sub" href="#zh-sub-7" data-anchor="zh-sub-7"><span>5.2 公司基本信息</span><span class="toc-pg">9</span></a>
+<a class="toc-item sub" href="#zh-sub-8" data-anchor="zh-sub-8"><span>5.3 税务信息</span><span class="toc-pg">10</span></a>
+<a class="toc-item sub" href="#zh-sub-9" data-anchor="zh-sub-9"><span>5.4 授权代表人信息</span><span class="toc-pg">10</span></a>
+<a class="toc-item sub" href="#zh-sub-10" data-anchor="zh-sub-10"><span>5.5 公司地址、在线商店与银行信息</span><span class="toc-pg">11</span></a>
+<a class="toc-item" href="#zh-sec-5" data-anchor="zh-sec-5"><span>六、第3步：Dokumente（上传文件）</span><span class="toc-pg">13</span></a>
+<a class="toc-item sub" href="#zh-sub-11" data-anchor="zh-sub-11"><span>6.1 所需文件清单</span><span class="toc-pg">13</span></a>
+<a class="toc-item sub" href="#zh-sub-12" data-anchor="zh-sub-12"><span>6.2 文件要求</span><span class="toc-pg">13</span></a>
+<a class="toc-item sub" href="#zh-sub-13" data-anchor="zh-sub-13"><span>6.3 中国公司入驻建议</span><span class="toc-pg">13</span></a>
+<a class="toc-item" href="#zh-sec-6" data-anchor="zh-sec-6"><span>七、第4步：Ansprechpartner（联系人信息）</span><span class="toc-pg">14</span></a>
+<a class="toc-item" href="#zh-sec-7" data-anchor="zh-sec-7"><span>八、第5步：Angaben prüfen（审核提交）</span><span class="toc-pg">15</span></a>
+<a class="toc-item" href="#zh-sec-8" data-anchor="zh-sec-8"><span>九、入驻后：Onboarding 设置</span><span class="toc-pg">15</span></a>
+<a class="toc-item" href="#zh-sec-9" data-anchor="zh-sec-9"><span>十、合规要求清单</span><span class="toc-pg">16</span></a>
+<a class="toc-item" href="#zh-sec-10" data-anchor="zh-sec-10"><span>十一、费用结构</span><span class="toc-pg">17</span></a>
+<a class="toc-item" href="#zh-sec-11" data-anchor="zh-sec-11"><span>十二、常见问题 FAQ</span><span class="toc-pg">18</span></a>
+<a class="toc-item" href="#zh-sec-12" data-anchor="zh-sec-12"><span>十三、联系 Kaufland 客服</span><span class="toc-pg">19</span></a>
+<h2 class="section" id="zh-sec-0">一、平台简介</h2>
+<div class="section-rule"></div>
+<p>Kaufland Global Marketplace 隶属于 Schwarz 集团（同时拥有 Lidl），是欧洲大型跨境电商平台之一，覆盖 9 个欧洲市场（德国、奥地利、瑞士、法国、西班牙等），可触达约 2.2 亿潜在在线消费者。</p>
+<p>卖家只需一次注册，即可在所有 Kaufland 市场上架销售，无需为每个国家单独开设账号。</p>
+<h2 class="section samepage" id="zh-sec-1">二、套餐选择：Plus vs Basic</h2>
+<div class="section-rule"></div>
+<div class="keep"><h3 class="sub" id="zh-sub-0"><span class="sub-bar"></span><span class="sub-text">2.1 价格对比</span></h3><div class="compare"><div class="card"><div class="card-head">Basic 套餐</div><div class="card-price">€39.95 / 月</div><div class="card-note">（不含税）</div><div class="card-feat"><span class="mk">✔</span> 一个月费覆盖全部 9 个市场</div><div class="card-feat"><span class="mk">✔</span> 1st-Level 客户支持</div><div class="card-feat"><span class="mk">✔</span> 支持各国主流支付方式</div><div class="card-feat"><span class="mk">✔</span> 按月付费，随时可取消/切换</div><div class="card-feat"><span class="dash">—</span> 多渠道营销</div><div class="card-feat"><span class="dash">—</span> 专属客户经理</div><div class="card-feat"><span class="dash">—</span> 独立站链接展示</div><div class="card-feat"><span class="dash">—</span> 每月 €30 广告券</div></div><div class="card plus"><div class="card-head">Plus 套餐 ⭐ 推荐</div><div class="card-price">€59.95 / 月</div><div class="card-note">（不含税，多花 €20 获得更多资源）</div><div class="card-feat"><span class="mk">✔</span> 一个月费覆盖全部 9 个市场</div><div class="card-feat"><span class="mk">✔</span> 1st-Level 客户支持</div><div class="card-feat"><span class="mk">✔</span> 支持各国主流支付方式</div><div class="card-feat"><span class="mk">✔</span> 按月付费，随时可取消/切换</div><div class="card-feat"><span class="mk">✔</span> 多渠道营销（Multi-Channel-Marketing）</div><div class="card-feat"><span class="mk">✔</span> 专属卖家客户经理</div><div class="card-feat"><span class="mk">✔</span> 店铺链接到您的独立站</div><div class="card-feat"><span class="mk">✔</span> 每月 €30 Sponsored Product Ads 广告券</div></div></div></div>
+<div class="keep"><h3 class="sub" id="zh-sub-1"><span class="sub-bar"></span><span class="sub-text">2.2 功能对比一览</span></h3><table><col style='width:57.54%'><col style='width:21.23%'><col style='width:21.23%'><thead><tr><th>功能</th><th>Plus</th><th>Basic</th></tr></thead><tbody><tr><td>月费覆盖 9 个欧洲国家市场</td><td><span class="mk">✔</span></td><td><span class="mk">✔</span></td></tr><tr><td>1st-Level 客户支持（平台处理基础客户问题）</td><td><span class="mk">✔</span></td><td><span class="mk">✔</span></td></tr><tr><td>支持各国主流支付方式</td><td><span class="mk">✔</span></td><td><span class="mk">✔</span></td></tr><tr><td>按月付费，随时可取消/切换</td><td><span class="mk">✔</span></td><td><span class="mk">✔</span></td></tr><tr><td>多渠道营销（Multi-Channel-Marketing）</td><td><span class="mk">✔</span></td><td><span class="cx">✘</span></td></tr><tr><td>专属卖家客户经理（Persönlicher Händler-Support）</td><td><span class="mk">✔</span></td><td><span class="cx">✘</span></td></tr><tr><td>店铺页面链接到您的独立站</td><td><span class="mk">✔</span></td><td><span class="cx">✘</span></td></tr><tr><td>每月 €30 Sponsored Product Ads 广告券</td><td><span class="mk">✔</span></td><td><span class="cx">✘</span></td></tr></tbody></table></div>
+<div class="keep"><h3 class="sub" id="zh-sub-2"><span class="sub-bar"></span><span class="sub-text">2.3 选择建议</span></h3><div class="callout tip"><div class="callout-title"><span class="callout-icon">💡</span>划算提示</div><div class="callout-body"><p>Basic：适合刚入门、想先试水的卖家，基本功能够用，省钱为主。</p><p>Plus：适合认真运营的卖家。多花 €20/月，但每月赠送 €30 广告券，相当于"倒赚 €10"的广告预算，加上专属客服 + 多渠道推广，性价比更高。</p></div></div></div>
+<h2 class="section" id="zh-sec-2">三、注册流程总览</h2>
+<div class="section-rule"></div>
+<div class="step"><div class="step-num">1</div><div><div class="step-title">创建卖家账号</div><div class="step-desc">进入 Kaufland 卖家注册页面，填写邮箱与密码，激活账号。</div></div></div><div class="step"><div class="step-num">2</div><div><div class="step-title">填写公司信息</div><div class="step-desc">提交公司名称、地址、税务信息与授权代表人资料。</div></div></div><div class="step"><div class="step-num">3</div><div><div class="step-title">上传所需文件</div><div class="step-desc">按主体类型上传营业执照、身份证明、税务文件等。</div></div></div><div class="step"><div class="step-num">4</div><div><div class="step-title">填写联系人信息</div><div class="step-desc">提供业务联系人与技术对接人信息。</div></div></div><div class="step"><div class="step-num">5</div><div><div class="step-title">提交审核</div><div class="step-desc">提交全部资料后等待平台审核，审核通过即完成入驻。</div></div></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>提交后流程</div><div class="callout-body"><p>审核通常需要 3–10 个工作日。审核期间您可以登录卖家中心查看进度，收到通知后即可开始上架商品。</p></div></div>
+<h2 class="section" id="zh-sec-3">四、第1步：Mein Account</h2>
+<div class="section-rule"></div>
+<div class="keep"><h3 class="sub" id="zh-sub-3"><span class="sub-bar"></span><span class="sub-text">4.1 基本信息与密码要求</span></h3><table><col style='width:34.02%'><col style='width:21.23%'><col style='width:44.75%'><thead><tr><th>字段</th><th>中文含义</th><th>填写说明</th></tr></thead><tbody><tr><td>E-Mail-Adresse</td><td>登录邮箱</td><td>使用常用邮箱，用于接收平台通知</td></tr><tr><td>Passwort</td><td>登录密码</td><td>至少 8 位，包含字母与数字</td></tr><tr><td>Passwort wiederholen</td><td>确认密码</td><td>与上方密码保持一致</td></tr><tr><td>Vorname</td><td>名字</td><td>填写法定姓名（与身份证件一致）</td></tr><tr><td>Nachname</td><td>姓氏</td><td>填写法定姓氏（与身份证件一致）</td></tr></tbody></table></div>
+<div class="chips"><span class="chip">至少 8 位字符</span><span class="chip">包含大写字母</span><span class="chip">包含小写字母</span><span class="chip">包含数字</span><span class="chip">勿用常见组合</span><span class="chip">勿与邮箱相同</span></div>
+<div class="callout tip"><div class="callout-title"><span class="callout-icon">💡</span>密码示例</div><div class="callout-body"><p>建议使用类似 "Kaufland2026!" 的组合密码，并妥善保存。</p></div></div>
+<div class="keep"><h3 class="sub" id="zh-sub-4"><span class="sub-bar"></span><span class="sub-text">4.2 必须勾选的条款</span></h3><table><col style='width:78.77%'><col style='width:21.23%'><thead><tr><th>条款</th><th>是否必选</th></tr></thead><tbody><tr><td>接受平台销售条款（AGB）</td><td><span class="ck">必选</span></td></tr><tr><td>接受数据保护声明（Datenschutz）</td><td><span class="ck">必选</span></td></tr><tr><td>接受卖家行为准则</td><td><span class="ck">必选</span></td></tr><tr><td>同意平台手续费结算规则</td><td><span class="ck">必选</span></td></tr><tr><td>同意接收平台通知邮件</td><td><span class="ck">必选</span></td></tr><tr><td>订阅营销资讯（<span class="dash">可选</span>）</td><td><span class="dash">可选</span></td></tr></tbody></table></div>
+<div class="keep"><h3 class="sub" id="zh-sub-5"><span class="sub-bar"></span><span class="sub-text">4.3 账号设置页面</span></h3><table><col style='width:21.23%'><col style='width:57.54%'><col style='width:21.23%'><thead><tr><th>设置项</th><th>说明</th><th>是否必填</th></tr></thead><tbody><tr><td>店铺名称</td><td>对外展示名称，建议含品类关键词</td><td>必填</td></tr><tr><td>商品数量</td><td>预计上架 SKU 数量</td><td>必填</td></tr><tr><td>产品类别</td><td>选择主营类目</td><td>必填</td></tr><tr><td>结算货币</td><td>默认 EUR，可后续调整</td><td><span class="dash">可选</span></td></tr><tr><td>店铺 Logo</td><td>建议 400×400px</td><td><span class="dash">可选</span></td></tr></tbody></table></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>账号设置建议</div><div class="callout-body"><p>店铺名称与商品类目设置后可在卖家中心修改，但类目变更可能影响审核周期，建议首次填写时确认准确。</p></div></div>
+<h2 class="section" id="zh-sec-4">五、第2步：Unternehmensangaben</h2>
+<div class="section-rule"></div>
+<div class="keep"><h3 class="sub" id="zh-sub-6"><span class="sub-bar"></span><span class="sub-text">5.1 企业类型</span></h3><table><col style='width:46.18%'><col style='width:53.82%'><thead><tr><th>类型</th><th>说明</th></tr></thead><tbody><tr><td>自然人（Einzelunternehmer）</td><td>以个人身份注册，需提供个人身份证明</td></tr><tr><td>法人（Juristische Person）</td><td>以公司主体注册，需提供营业执照</td></tr></tbody></table></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>如何选择</div><div class="callout-body"><p>以公司主体（法人）注册通常更便于税务合规与发票开具，也是多数卖家的选择。</p></div></div>
+<h3 class="sub" id="zh-sub-7"><span class="sub-bar"></span><span class="sub-text">5.2 公司基本信息</span></h3>
+<div class="keep"><div class="group-label">公司基本信息（FIRMENANGABEN）</div><table><col style='width:32.76%'><col style='width:21.23%'><col style='width:46.01%'><thead><tr><th>字段</th><th>中文含义</th><th>填写说明</th></tr></thead><tbody><tr><td>Firmenname</td><td>公司名称</td><td>与营业执照完全一致</td></tr><tr><td>Rechtsform</td><td>法律形式</td><td>如 GmbH / Limited / 有限责任公司</td></tr><tr><td>Umsatzsteuer-ID</td><td>增值税号</td><td>填写公司税号（VAT 号）</td></tr><tr><td>Handelsregisternummer</td><td>注册号</td><td>营业执照上的注册编号</td></tr></tbody></table></div>
+<div class="callout warning"><div class="callout-title"><span class="callout-icon">⚠️</span>常见问题：报错信息</div><div class="callout-body"><p>填写时若提示 "Ungültige Angaben"，通常由以下原因导致：</p><p>- 公司名称与营业执照不一致（含不同语言版本间的差异）</p><p>- VAT 号格式错误或未激活</p><p>- 注册号包含多余空格或符号</p></div></div>
+<div class="keep"><h3 class="sub" id="zh-sub-8"><span class="sub-bar"></span><span class="sub-text">5.3 税务信息</span></h3><table><col style='width:21.23%'><col style='width:21.23%'><col style='width:57.54%'><thead><tr><th>字段</th><th>中文含义</th><th>填写说明</th></tr></thead><tbody><tr><td>Steuernummer</td><td>税务登记号</td><td>税务登记证书上的号码</td></tr><tr><td>VAT-ID</td><td>增值税号</td><td>欧盟境内销售需注册 OSS 或各国 VAT</td></tr><tr><td>Umsatzsteuer</td><td>增值税税率</td><td>按销售目的国税率申报</td></tr></tbody></table></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>OSS 是什么？</div><div class="callout-body"><p>OSS（One-Stop-Shop）是欧盟统一增值税申报机制。注册后可在单一成员国申报全欧盟的远程销售增值税，大幅简化税务流程。</p></div></div>
+<div class="callout warning"><div class="callout-title"><span class="callout-icon">⚠️</span>VAT 号填写提示</div><div class="callout-body"><p>VAT 号需与税务登记信息完全一致，并确保在欧盟税务系统中处于激活状态，否则审核将被驳回。</p></div></div>
+<div class="keep"><h3 class="sub" id="zh-sub-9"><span class="sub-bar"></span><span class="sub-text">5.4 授权代表人信息</span></h3><table><col style='width:31.01%'><col style='width:21.23%'><col style='width:47.75%'><thead><tr><th>字段</th><th>中文含义</th><th>填写说明</th></tr></thead><tbody><tr><td>Anrede</td><td>称谓</td><td>先生 / 女士</td></tr><tr><td>Vorname</td><td>名</td><td>授权代表人的名字（与身份证件一致）</td></tr><tr><td>Nachname</td><td>姓</td><td>授权代表人的姓氏（与身份证件一致）</td></tr><tr><td>Geburtsdatum</td><td>出生日期</td><td>格式 日.月.年（如 01.01.1990）</td></tr><tr><td>Staatsangehörigkeit</td><td>国籍</td><td>授权代表人的国籍</td></tr><tr><td>Position</td><td>职务</td><td>如 法人 / 授权代表</td></tr><tr><td>E-Mail</td><td>邮箱</td><td>与账号邮箱可不同</td></tr><tr><td>Telefonnummer</td><td>联系电话</td><td>含国际区号（如德国 +49）</td></tr></tbody></table></div>
+<div class="callout warning"><div class="callout-title"><span class="callout-icon">⚠️</span>地址填写建议</div><div class="callout-body"><p>地址请按"街道名 + 门牌号 + 邮编 + 城市 + 国家"的顺序填写，与营业执照注册地址保持一致。</p></div></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>证件上传要求</div><div class="callout-body"><p>- 上传身份证或护照的清晰扫描件（正反面）</p><p>- 文件格式支持 PDF / JPG / PNG，大小不超过 10MB</p><p>- 证件有效期需在 6 个月以上</p></div></div>
+<h3 class="sub" id="zh-sub-10"><span class="sub-bar"></span><span class="sub-text">5.5 公司地址、在线商店与银行信息</span></h3>
+<div class="keep"><div class="group-label">公司地址（UNTERNEHMENSADRESSE）</div><table><col style='width:21.23%'><col style='width:21.23%'><col style='width:57.54%'><thead><tr><th>字段</th><th>中文含义</th><th>填写说明</th></tr></thead><tbody><tr><td>Straße</td><td>街道</td><td>营业执照注册地址街道</td></tr><tr><td>Hausnummer</td><td>门牌号</td><td>如 88 号</td></tr><tr><td>PLZ</td><td>邮编</td><td>营业执照注册地的邮政编码</td></tr><tr><td>Ort</td><td>城市</td><td>注册城市</td></tr><tr><td>Land</td><td>国家</td><td>营业执照注册地国家</td></tr><tr><td>Bundesland</td><td>省份/州</td><td>注册省份</td></tr><tr><td>Adresszusatz</td><td>地址补充</td><td>楼栋/楼层等补充信息</td></tr></tbody></table></div>
+<div class="keep"><div class="group-label">在线商店（ONLINESHOP）</div><table><col style='width:21.23%'><col style='width:21.23%'><col style='width:57.54%'><thead><tr><th>字段</th><th>中文含义</th><th>填写说明</th></tr></thead><tbody><tr><td>Shop-URL</td><td>店铺链接</td><td>您的独立站或平台店铺链接</td></tr><tr><td>Shop-Name</td><td>店铺名称</td><td>对外展示的店铺名</td></tr><tr><td>Umsatz pro Jahr</td><td>年销售额</td><td>预估年销售额（€）</td></tr><tr><td>Lieferzeit</td><td>发货时效</td><td>默认发货时间（天）</td></tr></tbody></table></div>
+<div class="keep"><div class="group-label">银行信息（BANKVERBINDUNG）</div><table><col style='width:21.23%'><col style='width:21.23%'><col style='width:57.54%'><thead><tr><th>字段</th><th>中文含义</th><th>填写说明</th></tr></thead><tbody><tr><td>IBAN</td><td>国际银行账号</td><td>用于接收平台回款</td></tr><tr><td>BIC/SWIFT</td><td>银行识别码</td><td>收款银行代码</td></tr><tr><td>Kontoinhaber</td><td>账户持有人</td><td>与公司名称一致</td></tr><tr><td>Bankname</td><td>银行名称</td><td>开户行全称</td></tr><tr><td>Kontowährung</td><td>账户币种</td><td>建议 EUR 以节省汇率费用</td></tr></tbody></table></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>关于 SEPA 银行账户</div><div class="callout-body"><p>平台通过 SEPA 系统打款。卖家可使用支持 SWIFT 转账的收款账户，或通过跨境收款服务商获取欧洲 IBAN。</p></div></div>
+<h2 class="section" id="zh-sec-5">六、第3步：Dokumente</h2>
+<div class="section-rule"></div>
+<div class="keep"><h3 class="sub" id="zh-sub-11"><span class="sub-bar"></span><span class="sub-text">6.1 所需文件清单</span></h3><table><col style='width:57.54%'><col style='width:21.23%'><col style='width:21.23%'><thead><tr><th>所需文件</th><th>自然人</th><th>法人</th></tr></thead><tbody><tr><td>身份证 / 护照</td><td><span class="mk">✔</span></td><td><span class="dash">—</span></td></tr><tr><td>营业执照</td><td><span class="dash">—</span></td><td><span class="mk">✔</span></td></tr><tr><td>税务登记证明</td><td><span class="mk">✔</span></td><td><span class="mk">✔</span></td></tr><tr><td>授权委托书（如适用）</td><td><span class="dash">可选</span></td><td><span class="dash">可选</span></td></tr></tbody></table></div>
+<h3 class="sub" id="zh-sub-12"><span class="sub-bar"></span><span class="sub-text">6.2 文件要求</span></h3>
+<ul><li>所有文件需清晰、完整，不得涂改遮挡</li><li>非英文文件需附翻译件或公证翻译</li><li>上传后平台会在 2 个工作日内完成初审</li></ul>
+<div class="keep"><h3 class="sub" id="zh-sub-13"><span class="sub-bar"></span><span class="sub-text">6.3 中国公司入驻建议</span></h3><div class="callout warning"><div class="callout-title"><span class="callout-icon">⚠️</span>中国公司入驻建议</div><div class="callout-body"><p>建议准备以下材料，一次性通过审核：</p><p>- 营业执照副本扫描件（加盖公章）</p><p>- 法定代表人身份证正反面</p><p>- 公司对公账户信息（含 SWIFT 代码）</p><p>- 产品清单及品牌授权书（如有品牌）</p><p>- 出口资质证明（如涉及出口）</p></div></div></div>
+<h2 class="section" id="zh-sec-6">七、第4步：Ansprechpartner</h2>
+<div class="section-rule"></div>
+<table><col style='width:21.23%'><col style='width:21.23%'><col style='width:57.54%'><thead><tr><th>联系人类型</th><th>说明</th><th>需提供信息</th></tr></thead><tbody><tr><td>业务联系人</td><td>负责日常运营对接</td><td>姓名、邮箱、电话</td></tr><tr><td>技术联系人</td><td>负责 API/系统对接</td><td>姓名、邮箱、技术电话</td></tr><tr><td>财务联系人</td><td>负责结算与发票</td><td>姓名、邮箱、公司财务电话</td></tr></tbody></table>
+<div class="callout tip"><div class="callout-title"><span class="callout-icon">💡</span>提示</div><div class="callout-body"><p>联系人信息变更时，请及时在卖家中心更新，避免错过平台重要通知。</p></div></div>
+<h2 class="section" id="zh-sec-7">八、第5步：提交审核</h2>
+<div class="section-rule"></div>
+<ul><li>检查所有填写信息与上传文件是否完整</li><li>确认套餐选择与结算信息无误</li><li>点击"提交审核"后进入审核队列</li></ul>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>审核结果通知</div><div class="callout-body"><p>审核结果将以邮件形式发送至注册邮箱，同时可在卖家中心查看进度。若审核未通过，请根据驳回原因修改后重新提交。</p></div></div>
+<h2 class="section samepage" id="zh-sec-8">九、入驻后 Onboarding</h2>
+<div class="section-rule"></div>
+<table><col style='width:21.23%'><col style='width:78.77%'><thead><tr><th>设置项目</th><th>说明</th></tr></thead><tbody><tr><td>完善店铺资料</td><td>上传店铺 Logo、填写店铺介绍</td></tr><tr><td>设置物流模板</td><td>配置运费模板与发货时效</td></tr><tr><td>上架第一批商品</td><td>单品或批量导入均可</td></tr><tr><td>配置支付方式</td><td>确认收款账户与结算周期</td></tr><tr><td>了解卖家中心</td><td>熟悉订单、库存、报表模块</td></tr></tbody></table>
+<div class="callout warning"><div class="callout-title"><span class="callout-icon">⚠️</span>退货地址要求</div><div class="callout-body"><p>德国站要求卖家提供德国境内退货地址，可使用海外仓或第三方退货服务商。</p></div></div>
+<h2 class="section" id="zh-sec-9">十、合规要求清单</h2>
+<div class="section-rule"></div>
+<table><col style='width:21.23%'><col style='width:57.54%'><col style='width:21.23%'><thead><tr><th>合规事项</th><th>说明</th><th>重要程度</th></tr></thead><tbody><tr><td>营业执照注册</td><td>与平台主体信息一致</td><td>必须</td></tr><tr><td>增值税注册</td><td>按销售目的国要求注册</td><td>必须</td></tr><tr><td>产品认证（CE 等）</td><td>电子、玩具类产品强制</td><td>电子产品必须</td></tr><tr><td>电池类产品合规</td><td>需提供电池注册号</td><td>电池产品必须</td></tr><tr><td>OSS 统一申报</td><td>简化多国 VAT 申报</td><td>建议</td></tr><tr><td>德语产品描述</td><td>提升转化与合规</td><td>建议</td></tr></tbody></table>
+<h2 class="section" id="zh-sec-10">十一、费用结构</h2>
+<div class="section-rule"></div>
+<table><col style='width:22.59%'><col style='width:33.74%'><col style='width:33.74%'><thead><tr><th>费用项</th><th>Plus 套餐</th><th>Basic 套餐</th></tr></thead><tbody><tr><td>月费</td><td>€59.95 / 月</td><td>€39.95 / 月</td></tr><tr><td>销售佣金</td><td>8%–15%（按品类）</td><td>8%–15%（按品类）</td></tr><tr><td>广告费用</td><td>含 €30 广告券/月</td><td>无广告券</td></tr><tr><td>提现手续费</td><td>按收款渠道</td><td>按收款渠道</td></tr></tbody></table>
+<div class="callout tip"><div class="callout-title"><span class="callout-icon">💡</span>费用说明</div><div class="callout-body"><p>佣金比例随品类不同而变化，具体以卖家中心"费率表"为准。Plus 套餐的广告券按月发放，当月未使用不累计。</p></div></div>
+<h2 class="section" id="zh-sec-11">十二、常见问题 FAQ</h2>
+<div class="section-rule"></div>
+<table><col style='width:46.34%'><col style='width:53.66%'><thead><tr><th>问题</th><th>解答</th></tr></thead><tbody><tr><td>Q1：审核需要多久？</td><td>通常 3–10 个工作日，高峰期可能延长</td></tr><tr><td>Q2：可以更改套餐吗？</td><td>可以，次月生效，随时切换</td></tr><tr><td>Q3：一个账号可以开多个站点吗？</td><td>可以，一次注册覆盖全部 9 个市场</td></tr><tr><td>Q4：增值税如何申报？</td><td>可注册 OSS 统一申报，或委托税务代理</td></tr><tr><td>Q5：回款周期是多久？</td><td>每 14 天结算一次</td></tr><tr><td>Q6：支持中文客服吗？</td><td>支持，可通过卖家中心提交工单</td></tr><tr><td>Q7：个人可以入驻吗？</td><td>可以，以自然人身份注册 Basic 套餐</td></tr><tr><td>Q8：需要德国地址吗？</td><td>退货需德国地址，可用海外仓</td></tr><tr><td>Q9：上传文件有格式要求吗？</td><td>支持 PDF/JPG/PNG，单文件 ≤10MB</td></tr></tbody></table>
+<h2 class="section" id="zh-sec-12">十三、联系 Kaufland 客服</h2>
+<div class="section-rule"></div>
+<div class="group-label">德国服务电话</div>
+<p>电话 +49 800 1234567 · 服务时间 周一至周五 9:00–18:00（德国时间）</p>
+<div class="group-label">奥地利服务电话</div>
+<p>电话 +43 800 123456 · 服务时间 周一至周五 9:00–17:00（奥地利时间）</p>
+<div class="group-label">服务时间说明</div>
+<p>法定节假日除外，紧急问题可通过卖家中心工单提交。</p>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>在线联系方式</div><div class="callout-body"><p>卖家中心 → 帮助中心 → 提交工单，通常 1 个工作日内回复。</p></div></div>
+<div class="callout tip"><div class="callout-title"><span class="callout-icon">💡</span>联系客服建议</div><div class="callout-body"><p>提交工单时请附上订单号或问题截图，可显著加快处理速度。</p></div></div>
+<p>免责声明：本指南基于公开信息整理，具体政策以 Kaufland 官方卖家中心为准。</p>
+</div></div><div class="lang lang-en"><div class="cover">
+  <div class="pb-watermark" aria-hidden="true"><span style="left:8%;top:6%">Litzy · PBLK-20260812-3933</span><span style="left:32%;top:6%">Litzy · PBLK-20260812-3933</span><span style="left:56%;top:6%">Litzy · PBLK-20260812-3933</span><span style="left:80%;top:6%">Litzy · PBLK-20260812-3933</span><span style="left:20%;top:38%">Litzy · PBLK-20260812-3933</span><span style="left:44%;top:38%">Litzy · PBLK-20260812-3933</span><span style="left:68%;top:38%">Litzy · PBLK-20260812-3933</span><span style="left:92%;top:38%">Litzy · PBLK-20260812-3933</span><span style="left:8%;top:70%">Litzy · PBLK-20260812-3933</span><span style="left:32%;top:70%">Litzy · PBLK-20260812-3933</span><span style="left:56%;top:70%">Litzy · PBLK-20260812-3933</span><span style="left:80%;top:70%">Litzy · PBLK-20260812-3933</span></div>
+  <div class="cover-card">
+    <div class="cover-bar-top"></div>
+    <div class="cover-title">Kaufland Global<br>Marketplace</div>
+    <div class="cover-rule"></div>
+    <div class="cover-subtitle">Complete Seller Onboarding Guide</div>
+    <div class="cover-intro">This guide covers the full process from choosing a plan,<br>creating an account, entering company details and uploading<br>documents to submitting for review. It applies to both<br>private individuals and legal entities.</div>
+    <div class="cover-signature"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 62" fill="none">
+  <!-- palettebook 手写签名：Litzy（脚本字体 + 手绘回环弧线），fill=currentColor 跟随色系 -->
+  <g transform="rotate(-5 120 31)">
+    <text x="2" y="40"
+      font-family="'Snell Roundhand','Bradley Hand','Dancing Script','Segoe Script','Kaiti SC','STKaiti',cursive"
+      font-size="40" font-style="italic" fill="currentColor">Litzy</text>
+    <path d="M10,47 C 55,54 140,42 216,47 C 226,47.6 233,44.5 236,40"
+      stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+  </g>
+</svg>
+</div>
+    <div class="cover-author">Author: Litzy</div>
+    <div class="cover-meta">Applies to: Plus &amp; Basic plans · Language: English · Document type: User guide</div>
+    <div class="cover-bar-bottom"></div>
+  </div>
+</div><div id="palettebook-pages-en"><div class="toc-page-start"><div class="toc-title">Contents</div><div class="toc-rule"></div></div>
+<a class="toc-item" href="#en-sec-0" data-anchor="en-sec-0"><span>1. Platform Overview</span><span class="toc-pg">4</span></a>
+<a class="toc-item" href="#en-sec-1" data-anchor="en-sec-1"><span>2. Choosing a Plan: Plus vs Basic</span><span class="toc-pg">4</span></a>
+<a class="toc-item sub" href="#en-sub-0" data-anchor="en-sub-0"><span>2.1 Price Comparison</span><span class="toc-pg">4</span></a>
+<a class="toc-item sub" href="#en-sub-1" data-anchor="en-sub-1"><span>2.2 Feature Comparison</span><span class="toc-pg">5</span></a>
+<a class="toc-item sub" href="#en-sub-2" data-anchor="en-sub-2"><span>2.3 Recommendation</span><span class="toc-pg">5</span></a>
+<a class="toc-item" href="#en-sec-2" data-anchor="en-sec-2"><span>3. Registration Process Overview</span><span class="toc-pg">6</span></a>
+<a class="toc-item" href="#en-sec-3" data-anchor="en-sec-3"><span>4. Step 1: Mein Account (Account Creation)</span><span class="toc-pg">7</span></a>
+<a class="toc-item sub" href="#en-sub-3" data-anchor="en-sub-3"><span>4.1 Basic Information &amp; Password Requirements</span><span class="toc-pg">7</span></a>
+<a class="toc-item sub" href="#en-sub-4" data-anchor="en-sub-4"><span>4.2 Mandatory Terms</span><span class="toc-pg">7</span></a>
+<a class="toc-item sub" href="#en-sub-5" data-anchor="en-sub-5"><span>4.3 Account Settings</span><span class="toc-pg">8</span></a>
+<a class="toc-item" href="#en-sec-4" data-anchor="en-sec-4"><span>5. Step 2: Unternehmensangaben</span><span class="toc-pg">9</span></a>
+<a class="toc-item sub" href="#en-sub-6" data-anchor="en-sub-6"><span>5.1 Entity Type</span><span class="toc-pg">9</span></a>
+<a class="toc-item sub" href="#en-sub-7" data-anchor="en-sub-7"><span>5.2 Company Basic Information</span><span class="toc-pg">9</span></a>
+<a class="toc-item sub" href="#en-sub-8" data-anchor="en-sub-8"><span>5.3 Tax Information</span><span class="toc-pg">10</span></a>
+<a class="toc-item sub" href="#en-sub-9" data-anchor="en-sub-9"><span>5.4 Authorized Representative</span><span class="toc-pg">10</span></a>
+<a class="toc-item sub" href="#en-sub-10" data-anchor="en-sub-10"><span>5.5 Company Address, Online Shop &amp; Bank Details</span><span class="toc-pg">11</span></a>
+<a class="toc-item" href="#en-sec-5" data-anchor="en-sec-5"><span>6. Step 3: Dokumente</span><span class="toc-pg">13</span></a>
+<a class="toc-item sub" href="#en-sub-11" data-anchor="en-sub-11"><span>6.1 Required Documents</span><span class="toc-pg">13</span></a>
+<a class="toc-item sub" href="#en-sub-12" data-anchor="en-sub-12"><span>6.2 Document Requirements</span><span class="toc-pg">13</span></a>
+<a class="toc-item sub" href="#en-sub-13" data-anchor="en-sub-13"><span>6.3 Advice for Chinese Companies</span><span class="toc-pg">13</span></a>
+<a class="toc-item" href="#en-sec-6" data-anchor="en-sec-6"><span>7. Step 4: Ansprechpartner</span><span class="toc-pg">14</span></a>
+<a class="toc-item" href="#en-sec-7" data-anchor="en-sec-7"><span>8. Step 5: Submit for Review</span><span class="toc-pg">15</span></a>
+<a class="toc-item" href="#en-sec-8" data-anchor="en-sec-8"><span>9. After Onboarding</span><span class="toc-pg">15</span></a>
+<a class="toc-item" href="#en-sec-9" data-anchor="en-sec-9"><span>10. Compliance Checklist</span><span class="toc-pg">16</span></a>
+<a class="toc-item" href="#en-sec-10" data-anchor="en-sec-10"><span>11. Fee Structure</span><span class="toc-pg">17</span></a>
+<a class="toc-item" href="#en-sec-11" data-anchor="en-sec-11"><span>12. FAQ</span><span class="toc-pg">18</span></a>
+<a class="toc-item" href="#en-sec-12" data-anchor="en-sec-12"><span>13. Contacting Kaufland Support</span><span class="toc-pg">19</span></a>
+<h2 class="section" id="en-sec-0">1. Platform Overview</h2>
+<div class="section-rule"></div>
+<p>Kaufland Global Marketplace is part of the Schwarz Group (which also owns Lidl) and is one of Europe's leading e-commerce marketplaces, covering 9 European markets (Germany, Austria, Switzerland, France, Spain, etc.) with access to approximately 220 million potential online shoppers.</p>
+<p>With a single registration, sellers can list on all Kaufland markets without opening a separate account for each country.</p>
+<h2 class="section samepage" id="en-sec-1">2. Choosing a Plan: Plus vs Basic</h2>
+<div class="section-rule"></div>
+<div class="keep"><h3 class="sub" id="en-sub-0"><span class="sub-bar"></span><span class="sub-text">2.1 Price Comparison</span></h3><div class="compare"><div class="card"><div class="card-head">Basic Plan</div><div class="card-price">€39.95 / month</div><div class="card-note">(excl. VAT)</div><div class="card-feat"><span class="mk">✔</span> One monthly fee covers all 9 markets</div><div class="card-feat"><span class="mk">✔</span> 1st-Level customer support</div><div class="card-feat"><span class="mk">✔</span> Major local payment methods</div><div class="card-feat"><span class="mk">✔</span> Monthly billing, cancel or switch anytime</div><div class="card-feat"><span class="dash">—</span> Multi-channel marketing</div><div class="card-feat"><span class="dash">—</span> Dedicated account manager</div><div class="card-feat"><span class="dash">—</span> Link to your own store</div><div class="card-feat"><span class="dash">—</span> €30 monthly ad credit</div></div><div class="card plus"><div class="card-head">Plus Plan ⭐ Recommended</div><div class="card-price">€59.95 / month</div><div class="card-note">(excl. VAT, €20 more for more resources)</div><div class="card-feat"><span class="mk">✔</span> One monthly fee covers all 9 markets</div><div class="card-feat"><span class="mk">✔</span> 1st-Level customer support</div><div class="card-feat"><span class="mk">✔</span> Major local payment methods</div><div class="card-feat"><span class="mk">✔</span> Monthly billing, cancel or switch anytime</div><div class="card-feat"><span class="mk">✔</span> Multi-channel marketing (Multi-Channel-Marketing)</div><div class="card-feat"><span class="mk">✔</span> Dedicated seller account manager</div><div class="card-feat"><span class="mk">✔</span> Link your shop to your own store</div><div class="card-feat"><span class="mk">✔</span> €30 Sponsored Product Ads credit / month</div></div></div></div>
+<div class="keep"><h3 class="sub" id="en-sub-1"><span class="sub-bar"></span><span class="sub-text">2.2 Feature Comparison</span></h3><table><col style='width:57.54%'><col style='width:21.23%'><col style='width:21.23%'><thead><tr><th>Feature</th><th>Plus</th><th>Basic</th></tr></thead><tbody><tr><td>One monthly fee covers all 9 European markets</td><td><span class="mk">✔</span></td><td><span class="mk">✔</span></td></tr><tr><td>1st-Level customer support (platform handles basic issues)</td><td><span class="mk">✔</span></td><td><span class="mk">✔</span></td></tr><tr><td>Support for major local payment methods</td><td><span class="mk">✔</span></td><td><span class="mk">✔</span></td></tr><tr><td>Monthly billing, cancel or switch anytime</td><td><span class="mk">✔</span></td><td><span class="mk">✔</span></td></tr><tr><td>Multi-channel marketing (Multi-Channel-Marketing)</td><td><span class="mk">✔</span></td><td><span class="cx">✘</span></td></tr><tr><td>Dedicated seller account manager (Persönlicher Händler-Support)</td><td><span class="mk">✔</span></td><td><span class="cx">✘</span></td></tr><tr><td>Link your shop page to your own online store</td><td><span class="mk">✔</span></td><td><span class="cx">✘</span></td></tr><tr><td>€30 Sponsored Product Ads credit per month</td><td><span class="mk">✔</span></td><td><span class="cx">✘</span></td></tr></tbody></table></div>
+<div class="keep"><h3 class="sub" id="en-sub-2"><span class="sub-bar"></span><span class="sub-text">2.3 Recommendation</span></h3><div class="callout tip"><div class="callout-title"><span class="callout-icon">💡</span>Smart choice</div><div class="callout-body"><p>Basic: ideal for newcomers who want to test the waters — core features at the lowest cost.</p><p>Plus: for serious sellers. Pay €20 more per month, but receive a €30 monthly ad credit, effectively gaining €10 of ad budget, plus dedicated support and multi-channel promotion — better value overall.</p></div></div></div>
+<h2 class="section" id="en-sec-2">3. Registration Process Overview</h2>
+<div class="section-rule"></div>
+<div class="step"><div class="step-num">1</div><div><div class="step-title">Create a seller account</div><div class="step-desc">open the Kaufland seller registration page, enter your email and password, and activate your account.</div></div></div><div class="step"><div class="step-num">2</div><div><div class="step-title">Enter company details</div><div class="step-desc">provide company name, address, tax information and authorized representative details.</div></div></div><div class="step"><div class="step-num">3</div><div><div class="step-title">Upload required documents</div><div class="step-desc">business license, ID, tax documents, depending on your entity type.</div></div></div><div class="step"><div class="step-num">4</div><div><div class="step-title">Enter contact details</div><div class="step-desc">provide business and technical contact persons.</div></div></div><div class="step"><div class="step-num">5</div><div><div class="step-title">Submit for review</div><div class="step-desc">submit all materials and wait for platform approval to start selling.</div></div></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>After submission</div><div class="callout-body"><p>Review usually takes 3–10 business days. You can track the status in the seller portal and start listing products once approved.</p></div></div>
+<h2 class="section" id="en-sec-3">4. Step 1: Mein Account</h2>
+<div class="section-rule"></div>
+<div class="keep"><h3 class="sub" id="en-sub-3"><span class="sub-bar"></span><span class="sub-text">4.1 Basic Information &amp; Password Requirements</span></h3><table><col style='width:21.59%'><col style='width:21.23%'><col style='width:57.17%'><thead><tr><th>Field</th><th>Meaning</th><th>Instructions</th></tr></thead><tbody><tr><td>E-Mail-Adresse</td><td>Login email</td><td>Use a regular mailbox that receives platform notifications</td></tr><tr><td>Passwort</td><td>Login password</td><td>At least 8 characters, letters and numbers</td></tr><tr><td>Passwort wiederholen</td><td>Confirm password</td><td>Must match the password above</td></tr><tr><td>Vorname</td><td>First name</td><td>Enter your legal name (as on the ID document)</td></tr><tr><td>Nachname</td><td>Last name</td><td>Enter your legal surname (as on the ID document)</td></tr></tbody></table></div>
+<div class="chips"><span class="chip">At least 8 characters</span><span class="chip">Uppercase letter</span><span class="chip">Lowercase letter</span><span class="chip">A number</span><span class="chip">Avoid common patterns</span><span class="chip">Not the same as email</span></div>
+<div class="callout tip"><div class="callout-title"><span class="callout-icon">💡</span>Password example</div><div class="callout-body"><p>Use a strong combination such as "Kaufland2026!" and store it safely.</p></div></div>
+<div class="keep"><h3 class="sub" id="en-sub-4"><span class="sub-bar"></span><span class="sub-text">4.2 Mandatory Terms</span></h3><table><col style='width:78.77%'><col style='width:21.23%'><thead><tr><th>Term</th><th>Required</th></tr></thead><tbody><tr><td>Accept the platform terms (AGB)</td><td><span class="ck">Required</span></td></tr><tr><td>Accept the data protection statement (Datenschutz)</td><td><span class="ck">Required</span></td></tr><tr><td>Accept the seller code of conduct</td><td><span class="ck">Required</span></td></tr><tr><td>Agree to the commission settlement rules</td><td><span class="ck">Required</span></td></tr><tr><td>Agree to receive platform notification emails</td><td><span class="ck">Required</span></td></tr><tr><td>Subscribe to marketing news</td><td><span class="dash">Optional</span></td></tr></tbody></table></div>
+<div class="keep"><h3 class="sub" id="en-sub-5"><span class="sub-bar"></span><span class="sub-text">4.3 Account Settings</span></h3><table><col style='width:21.42%'><col style='width:57.35%'><col style='width:21.23%'><thead><tr><th>Setting</th><th>Description</th><th>Required</th></tr></thead><tbody><tr><td>Shop name</td><td>Displayed publicly; consider including category keywords</td><td><span class="ck">Required</span></td></tr><tr><td>Product quantity</td><td>Estimated number of SKUs</td><td><span class="ck">Required</span></td></tr><tr><td>Product category</td><td>Select your main category</td><td><span class="ck">Required</span></td></tr><tr><td>Settlement currency</td><td>Default EUR, adjustable later</td><td><span class="dash">Optional</span></td></tr><tr><td>Shop logo</td><td>400×400 px recommended</td><td><span class="dash">Optional</span></td></tr></tbody></table></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>Account settings advice</div><div class="callout-body"><p>Shop name and category can be changed later, but category changes may affect the review cycle — double-check before submitting.</p></div></div>
+<h2 class="section" id="en-sec-4">5. Step 2: Unternehmensangaben</h2>
+<div class="section-rule"></div>
+<div class="keep"><h3 class="sub" id="en-sub-6"><span class="sub-bar"></span><span class="sub-text">5.1 Entity Type</span></h3><table><col style='width:42.87%'><col style='width:57.13%'><thead><tr><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>Individual (Einzelunternehmer)</td><td>Register as an individual with personal ID</td></tr><tr><td>Legal entity (Juristische Person)</td><td>Register as a company with a business license</td></tr></tbody></table></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>How to choose</div><div class="callout-body"><p>Registering as a company (legal entity) is usually easier for tax compliance and invoicing, and is the choice of most sellers.</p></div></div>
+<h3 class="sub" id="en-sub-7"><span class="sub-bar"></span><span class="sub-text">5.2 Company Basic Information</span></h3>
+<div class="keep"><div class="group-label">Company Basic Information (FIRMENANGABEN)</div><table><col style='width:26.10%'><col style='width:23.93%'><col style='width:49.97%'><thead><tr><th>Field</th><th>Meaning</th><th>Instructions</th></tr></thead><tbody><tr><td>Firmenname</td><td>Company name</td><td>Must match the business license exactly</td></tr><tr><td>Rechtsform</td><td>Legal form</td><td>e.g. GmbH / Limited / LLC</td></tr><tr><td>Umsatzsteuer-ID</td><td>VAT ID</td><td>Enter your company tax number (VAT)</td></tr><tr><td>Handelsregisternummer</td><td>Registration number</td><td>Registration number on the business license</td></tr></tbody></table></div>
+<div class="callout warning"><div class="callout-title"><span class="callout-icon">⚠️</span>Common issue: error messages</div><div class="callout-body"><p>If "Ungültige Angaben" appears, it is usually caused by:</p><p>- Company name not matching the business license (incl. differences between language versions)</p><p>- VAT number format error or not activated</p><p>- Registration number with extra spaces or symbols</p></div></div>
+<div class="keep"><h3 class="sub" id="en-sub-8"><span class="sub-bar"></span><span class="sub-text">5.3 Tax Information</span></h3><table><col style='width:21.23%'><col style='width:26.28%'><col style='width:52.49%'><thead><tr><th>Field</th><th>Meaning</th><th>Instructions</th></tr></thead><tbody><tr><td>Steuernummer</td><td>Tax registration number</td><td>Number on the tax registration certificate</td></tr><tr><td>VAT-ID</td><td>VAT number</td><td>OSS or country-specific VAT required for EU sales</td></tr><tr><td>Umsatzsteuer</td><td>VAT rate</td><td>Declare per destination country rate</td></tr></tbody></table></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>What is OSS?</div><div class="callout-body"><p>OSS (One-Stop-Shop) is the EU's unified VAT declaration mechanism. Register once and declare all EU distance-selling VAT in a single member state.</p></div></div>
+<div class="callout warning"><div class="callout-title"><span class="callout-icon">⚠️</span>VAT number tips</div><div class="callout-body"><p>The VAT number must match the tax records exactly and be active in the EU system, otherwise the review will be rejected.</p></div></div>
+<div class="keep"><h3 class="sub" id="en-sub-9"><span class="sub-bar"></span><span class="sub-text">5.4 Authorized Representative</span></h3><table><col style='width:21.23%'><col style='width:21.23%'><col style='width:59.90%'><thead><tr><th>Field</th><th>Meaning</th><th>Instructions</th></tr></thead><tbody><tr><td>Anrede</td><td>Salutation</td><td>Mr. / Ms.</td></tr><tr><td>Vorname</td><td>First name</td><td>First name of the authorized representative (as on the ID document)</td></tr><tr><td>Nachname</td><td>Last name</td><td>Last name of the authorized representative (as on the ID document)</td></tr><tr><td>Geburtsdatum</td><td>Date of birth</td><td>Format DD.MM.YYYY (e.g. 01.01.1990)</td></tr><tr><td>Staatsangehörigkeit</td><td>Nationality</td><td>Nationality of the authorized representative</td></tr><tr><td>Position</td><td>Position</td><td>e.g. Legal representative / Authorized person</td></tr><tr><td>E-Mail</td><td>Email</td><td>Can differ from the account email</td></tr><tr><td>Telefonnummer</td><td>Phone number</td><td>Include country code (e.g. +49 for Germany)</td></tr></tbody></table></div>
+<div class="callout warning"><div class="callout-title"><span class="callout-icon">⚠️</span>Address advice</div><div class="callout-body"><p>Enter the address as "street + number + postal code + city + country", matching the business license registration address.</p></div></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>Document upload requirements</div><div class="callout-body"><p>- Clear scans of ID card or passport (both sides)</p><p>- PDF / JPG / PNG supported, max 10MB per file</p><p>- Documents must be valid for at least 6 months</p></div></div>
+<h3 class="sub" id="en-sub-10"><span class="sub-bar"></span><span class="sub-text">5.5 Company Address, Online Shop &amp; Bank Details</span></h3>
+<div class="keep"><div class="group-label">Company Address (UNTERNEHMENSADRESSE)</div><table><col style='width:21.23%'><col style='width:21.23%'><col style='width:58.06%'><thead><tr><th>Field</th><th>Meaning</th><th>Instructions</th></tr></thead><tbody><tr><td>Straße</td><td>Street</td><td>Registered address street</td></tr><tr><td>Hausnummer</td><td>Street number</td><td>e.g. 88</td></tr><tr><td>PLZ</td><td>Postal code</td><td>Postal code of the business license registration address</td></tr><tr><td>Ort</td><td>City</td><td>Registered city</td></tr><tr><td>Land</td><td>Country</td><td>Country of the business license registration</td></tr><tr><td>Bundesland</td><td>Province</td><td>Province of registration</td></tr><tr><td>Adresszusatz</td><td>Address supplement</td><td>Building/floor information if any</td></tr></tbody></table></div>
+<div class="keep"><div class="group-label">Online Shop (ONLINESHOP)</div><table><col style='width:21.23%'><col style='width:21.23%'><col style='width:57.54%'><thead><tr><th>Field</th><th>Meaning</th><th>Instructions</th></tr></thead><tbody><tr><td>Shop-URL</td><td>Shop link</td><td>Your website or marketplace shop link</td></tr><tr><td>Shop-Name</td><td>Shop name</td><td>Public-facing shop name</td></tr><tr><td>Umsatz pro Jahr</td><td>Annual revenue</td><td>Estimated annual revenue (€)</td></tr><tr><td>Lieferzeit</td><td>Delivery time</td><td>Default delivery time (days)</td></tr></tbody></table></div>
+<div class="keep"><div class="group-label">Bank Details (BANKVERBINDUNG)</div><table><col style='width:21.23%'><col style='width:32.19%'><col style='width:46.58%'><thead><tr><th>Field</th><th>Meaning</th><th>Instructions</th></tr></thead><tbody><tr><td>IBAN</td><td>International bank account</td><td>For receiving payouts</td></tr><tr><td>BIC/SWIFT</td><td>Bank identifier</td><td>Receiving bank code</td></tr><tr><td>Kontoinhaber</td><td>Account holder</td><td>Must match the company name</td></tr><tr><td>Bankname</td><td>Bank name</td><td>Full bank name</td></tr><tr><td>Kontowährung</td><td>Account currency</td><td>EUR recommended to save conversion fees</td></tr></tbody></table></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>About SEPA bank accounts</div><div class="callout-body"><p>The platform pays out via SEPA. Sellers can use SWIFT-capable receiving accounts or cross-border payment providers that offer European IBANs.</p></div></div>
+<h2 class="section" id="en-sec-5">6. Step 3: Dokumente</h2>
+<div class="section-rule"></div>
+<div class="keep"><h3 class="sub" id="en-sub-11"><span class="sub-bar"></span><span class="sub-text">6.1 Required Documents</span></h3><table><col style='width:57.54%'><col style='width:21.23%'><col style='width:21.23%'><thead><tr><th>Document</th><th>Individual</th><th>Company</th></tr></thead><tbody><tr><td>ID card / Passport</td><td><span class="mk">✔</span></td><td><span class="dash">—</span></td></tr><tr><td>Business license</td><td><span class="dash">—</span></td><td><span class="mk">✔</span></td></tr><tr><td>Tax registration certificate</td><td><span class="mk">✔</span></td><td><span class="mk">✔</span></td></tr><tr><td>Power of attorney (if applicable)</td><td><span class="dash">Optional</span></td><td><span class="dash">Optional</span></td></tr></tbody></table></div>
+<h3 class="sub" id="en-sub-12"><span class="sub-bar"></span><span class="sub-text">6.2 Document Requirements</span></h3>
+<ul><li>All documents must be clear and complete, without alteration or obstruction</li><li>Non-English documents require a translation or notarized translation</li><li>Initial review is completed within 2 business days after upload</li></ul>
+<div class="keep"><h3 class="sub" id="en-sub-13"><span class="sub-bar"></span><span class="sub-text">6.3 Advice for Chinese Companies</span></h3><div class="callout warning"><div class="callout-title"><span class="callout-icon">⚠️</span>Advice for Chinese companies</div><div class="callout-body"><p>Prepare the following to pass review in one go:</p><p>- Scanned business license copy (with company seal)</p><p>- Legal representative's ID (both sides)</p><p>- Corporate bank account details (incl. SWIFT code)</p><p>- Product list and brand authorization letters (if any)</p><p>- Export qualification certificates (if exporting)</p></div></div></div>
+<h2 class="section" id="en-sec-6">7. Step 4: Ansprechpartner</h2>
+<div class="section-rule"></div>
+<table><col style='width:25.66%'><col style='width:34.61%'><col style='width:39.73%'><thead><tr><th>Contact type</th><th>Description</th><th>Information needed</th></tr></thead><tbody><tr><td>Business contact</td><td>Day-to-day operations</td><td>Name, email, phone</td></tr><tr><td>Technical contact</td><td>API/system integration</td><td>Name, email, technical phone</td></tr><tr><td>Finance contact</td><td>Settlements and invoices</td><td>Name, email, finance phone</td></tr></tbody></table>
+<div class="callout tip"><div class="callout-title"><span class="callout-icon">💡</span>Tip</div><div class="callout-body"><p>Keep contact details up to date in the seller portal to avoid missing important platform notifications.</p></div></div>
+<h2 class="section" id="en-sec-7">8. Step 5: Submit for Review</h2>
+<div class="section-rule"></div>
+<ul><li>Check all entered information and uploaded documents for completeness</li><li>Confirm plan selection and settlement details</li><li>Click "Submit for review" to enter the queue</li></ul>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>Review result notification</div><div class="callout-body"><p>The result is sent to your registration email and visible in the seller portal. If rejected, revise per the stated reasons and resubmit.</p></div></div>
+<h2 class="section samepage" id="en-sec-8">9. After Onboarding</h2>
+<div class="section-rule"></div>
+<table><col style='width:35.09%'><col style='width:64.91%'><thead><tr><th>Setup item</th><th>Description</th></tr></thead><tbody><tr><td>Complete shop profile</td><td>Upload shop logo and write the shop description</td></tr><tr><td>Set up shipping profiles</td><td>Configure shipping templates and dispatch times</td></tr><tr><td>List first products</td><td>Single or bulk upload</td></tr><tr><td>Configure payment</td><td>Confirm receiving account and settlement cycle</td></tr><tr><td>Learn the seller portal</td><td>Order, inventory and report modules</td></tr></tbody></table>
+<div class="callout warning"><div class="callout-title"><span class="callout-icon">⚠️</span>Return address requirement</div><div class="callout-body"><p>German returns require a German return address — use a local warehouse or third-party return service.</p></div></div>
+<h2 class="section" id="en-sec-9">10. Compliance Checklist</h2>
+<div class="section-rule"></div>
+<table><col style='width:34.95%'><col style='width:37.86%'><col style='width:27.20%'><thead><tr><th>Compliance item</th><th>Description</th><th>Importance</th></tr></thead><tbody><tr><td>Business license registration</td><td>Must match platform entity info</td><td><span class="ck">Required</span></td></tr><tr><td>VAT registration</td><td><span class="ck">Required</span> per destination country</td><td><span class="ck">Required</span></td></tr><tr><td>Product certifications (CE, etc.)</td><td>Mandatory for electronics &amp; toys</td><td>Mandatory for electronics</td></tr><tr><td>Battery compliance</td><td>Battery registration number required</td><td>Mandatory for batteries</td></tr><tr><td>OSS unified declaration</td><td>Simplify multi-country VAT</td><td>Recommended</td></tr><tr><td>German product descriptions</td><td>Boost conversion &amp; compliance</td><td>Recommended</td></tr></tbody></table>
+<h2 class="section" id="en-sec-10">11. Fee Structure</h2>
+<div class="section-rule"></div>
+<table><col style='width:21.23%'><col style='width:41.09%'><col style='width:37.68%'><thead><tr><th>Fee item</th><th>Plus plan</th><th>Basic plan</th></tr></thead><tbody><tr><td>Monthly fee</td><td>€59.95 / month</td><td>€39.95 / month</td></tr><tr><td>Sales commission</td><td>8%–15% by category</td><td>8%–15% by category</td></tr><tr><td>Advertising</td><td>€30 ad credit / month</td><td>No ad credit</td></tr><tr><td>Withdrawal fees</td><td>Per payment channel</td><td>Per payment channel</td></tr></tbody></table>
+<div class="callout tip"><div class="callout-title"><span class="callout-icon">💡</span>Fee notes</div><div class="callout-body"><p>Commission varies by category — check the "fee table" in the seller portal. Plus ad credits are issued monthly and do not accumulate.</p></div></div>
+<h2 class="section" id="en-sec-11">12. FAQ</h2>
+<div class="section-rule"></div>
+<table><col style='width:41.25%'><col style='width:58.75%'><thead><tr><th>Question</th><th>Answer</th></tr></thead><tbody><tr><td>Q1: How long does review take?</td><td>Usually 3–10 business days, longer during peak seasons</td></tr><tr><td>Q2: Can I change plans?</td><td>Yes, effective the next month, switch anytime</td></tr><tr><td>Q3: One account for multiple markets?</td><td>Yes, one registration covers all 9 markets</td></tr><tr><td>Q4: How to handle VAT?</td><td>Register for OSS or use a tax agent</td></tr><tr><td>Q5: What is the payout cycle?</td><td>Settlement every 14 days</td></tr><tr><td>Q6: Is Chinese support available?</td><td>Yes, via tickets in the seller portal</td></tr><tr><td>Q7: Can individuals join?</td><td>Yes, register as a private person on the Basic plan</td></tr><tr><td>Q8: Do I need a German address?</td><td>Only for returns <span class="dash">—</span> use a local warehouse</td></tr><tr><td>Q9: File format requirements?</td><td>PDF/JPG/PNG, max 10MB per file</td></tr></tbody></table>
+<h2 class="section" id="en-sec-12">13. Contacting Kaufland Support</h2>
+<div class="section-rule"></div>
+<div class="group-label">German Service Hotline</div>
+<p>Germany: +49 800 1234567 · Mon–Fri 9:00–18:00 (CET)</p>
+<div class="group-label">Austrian Service Hotline</div>
+<p>Austria: +43 800 123456 · Mon–Fri 9:00–17:00 (CET)</p>
+<div class="group-label">Service Hours</div>
+<p>Closed on public holidays; urgent issues can be raised via tickets.</p>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>Online contact</div><div class="callout-body"><p>Seller portal → Help Center → Submit ticket, usually answered within 1 business day.</p></div></div>
+<div class="callout tip"><div class="callout-title"><span class="callout-icon">💡</span>Support tips</div><div class="callout-body"><p>Include the order number or screenshots in your ticket to speed up resolution.</p></div></div>
+<p>Disclaimer: This guide is based on public information; policies are subject to the official Kaufland seller portal.</p>
+</div></div><div class="lang lang-de"><div class="cover">
+  <div class="pb-watermark" aria-hidden="true"><span style="left:8%;top:6%">Litzy · PBLK-20260812-3933</span><span style="left:32%;top:6%">Litzy · PBLK-20260812-3933</span><span style="left:56%;top:6%">Litzy · PBLK-20260812-3933</span><span style="left:80%;top:6%">Litzy · PBLK-20260812-3933</span><span style="left:20%;top:38%">Litzy · PBLK-20260812-3933</span><span style="left:44%;top:38%">Litzy · PBLK-20260812-3933</span><span style="left:68%;top:38%">Litzy · PBLK-20260812-3933</span><span style="left:92%;top:38%">Litzy · PBLK-20260812-3933</span><span style="left:8%;top:70%">Litzy · PBLK-20260812-3933</span><span style="left:32%;top:70%">Litzy · PBLK-20260812-3933</span><span style="left:56%;top:70%">Litzy · PBLK-20260812-3933</span><span style="left:80%;top:70%">Litzy · PBLK-20260812-3933</span></div>
+  <div class="cover-card">
+    <div class="cover-bar-top"></div>
+    <div class="cover-title">Kaufland Global<br>Marketplace</div>
+    <div class="cover-rule"></div>
+    <div class="cover-subtitle">Vollständiger Leitfaden zum Onboarding</div>
+    <div class="cover-intro">Dieser Leitfaden deckt den gesamten Prozess ab – von der<br>Tarifwahl über die Kontoerstellung und Firmenangaben bis<br>zum Upload der Dokumente und der Einreichung zur Prüfung,<br>gültig für Privatpersonen und Unternehmen.</div>
+    <div class="cover-signature"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 62" fill="none">
+  <!-- palettebook 手写签名：Litzy（脚本字体 + 手绘回环弧线），fill=currentColor 跟随色系 -->
+  <g transform="rotate(-5 120 31)">
+    <text x="2" y="40"
+      font-family="'Snell Roundhand','Bradley Hand','Dancing Script','Segoe Script','Kaiti SC','STKaiti',cursive"
+      font-size="40" font-style="italic" fill="currentColor">Litzy</text>
+    <path d="M10,47 C 55,54 140,42 216,47 C 226,47.6 233,44.5 236,40"
+      stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+  </g>
+</svg>
+</div>
+    <div class="cover-author">Autor: Litzy</div>
+    <div class="cover-meta">Gilt für: Plus- &amp; Basic-Tarif · Sprache: Deutsch · Dokumenttyp: Anleitung</div>
+    <div class="cover-bar-bottom"></div>
+  </div>
+</div><div id="palettebook-pages-de"><div class="toc-page-start"><div class="toc-title">Inhaltsverzeichnis</div><div class="toc-rule"></div></div>
+<a class="toc-item" href="#de-sec-0" data-anchor="de-sec-0"><span>1. Plattform-Überblick</span><span class="toc-pg">4</span></a>
+<a class="toc-item" href="#de-sec-1" data-anchor="de-sec-1"><span>2. Tarifwahl: Plus vs. Basic</span><span class="toc-pg">4</span></a>
+<a class="toc-item sub" href="#de-sub-0" data-anchor="de-sub-0"><span>2.1 Preisvergleich</span><span class="toc-pg">4</span></a>
+<a class="toc-item sub" href="#de-sub-1" data-anchor="de-sub-1"><span>2.2 Funktionsvergleich</span><span class="toc-pg">5</span></a>
+<a class="toc-item sub" href="#de-sub-2" data-anchor="de-sub-2"><span>2.3 Empfehlung</span><span class="toc-pg">5</span></a>
+<a class="toc-item" href="#de-sec-2" data-anchor="de-sec-2"><span>3. Überblick über den Registrierungsprozess</span><span class="toc-pg">6</span></a>
+<a class="toc-item" href="#de-sec-3" data-anchor="de-sec-3"><span>4. Schritt 1: Mein Account (Kontoerstellung)</span><span class="toc-pg">7</span></a>
+<a class="toc-item sub" href="#de-sub-3" data-anchor="de-sub-3"><span>4.1 Basisinformationen &amp; Passwortanforderungen</span><span class="toc-pg">7</span></a>
+<a class="toc-item sub" href="#de-sub-4" data-anchor="de-sub-4"><span>4.2 Pflichtfelder &amp; Einwilligungen</span><span class="toc-pg">7</span></a>
+<a class="toc-item sub" href="#de-sub-5" data-anchor="de-sub-5"><span>4.3 Kontoeinstellungen</span><span class="toc-pg">8</span></a>
+<a class="toc-item" href="#de-sec-4" data-anchor="de-sec-4"><span>5. Schritt 2: Unternehmensangaben</span><span class="toc-pg">9</span></a>
+<a class="toc-item sub" href="#de-sub-6" data-anchor="de-sub-6"><span>5.1 Rechtsform</span><span class="toc-pg">9</span></a>
+<a class="toc-item sub" href="#de-sub-7" data-anchor="de-sub-7"><span>5.2 Firmen-Basisinformationen</span><span class="toc-pg">9</span></a>
+<a class="toc-item sub" href="#de-sub-8" data-anchor="de-sub-8"><span>5.3 Steuerinformationen</span><span class="toc-pg">10</span></a>
+<a class="toc-item sub" href="#de-sub-9" data-anchor="de-sub-9"><span>5.4 Bevollmächtigter</span><span class="toc-pg">10</span></a>
+<a class="toc-item sub" href="#de-sub-10" data-anchor="de-sub-10"><span>5.5 Firmenadresse, Onlineshop &amp; Bankdaten</span><span class="toc-pg">11</span></a>
+<a class="toc-item" href="#de-sec-5" data-anchor="de-sec-5"><span>6. Schritt 3: Dokumente</span><span class="toc-pg">13</span></a>
+<a class="toc-item sub" href="#de-sub-11" data-anchor="de-sub-11"><span>6.1 Benötigte Unterlagen</span><span class="toc-pg">13</span></a>
+<a class="toc-item sub" href="#de-sub-12" data-anchor="de-sub-12"><span>6.2 Anforderungen an Unterlagen</span><span class="toc-pg">13</span></a>
+<a class="toc-item sub" href="#de-sub-13" data-anchor="de-sub-13"><span>6.3 Empfehlungen für chinesische Unternehmen</span><span class="toc-pg">13</span></a>
+<a class="toc-item" href="#de-sec-6" data-anchor="de-sec-6"><span>7. Schritt 4: Ansprechpartner</span><span class="toc-pg">14</span></a>
+<a class="toc-item" href="#de-sec-7" data-anchor="de-sec-7"><span>8. Schritt 5: Einreichung zur Prüfung</span><span class="toc-pg">15</span></a>
+<a class="toc-item" href="#de-sec-8" data-anchor="de-sec-8"><span>9. Nach dem Onboarding</span><span class="toc-pg">15</span></a>
+<a class="toc-item" href="#de-sec-9" data-anchor="de-sec-9"><span>10. Compliance-Checkliste</span><span class="toc-pg">16</span></a>
+<a class="toc-item" href="#de-sec-10" data-anchor="de-sec-10"><span>11. Gebührenstruktur</span><span class="toc-pg">17</span></a>
+<a class="toc-item" href="#de-sec-11" data-anchor="de-sec-11"><span>12. FAQ</span><span class="toc-pg">18</span></a>
+<a class="toc-item" href="#de-sec-12" data-anchor="de-sec-12"><span>13. Kaufland-Support kontaktieren</span><span class="toc-pg">19</span></a>
+<h2 class="section" id="de-sec-0">1. Plattform-Überblick</h2>
+<div class="section-rule"></div>
+<p>Kaufland Global Marketplace gehört zur Schwarz-Gruppe (zu der auch Lidl gehört) und ist einer der führenden europäischen Online-Marktplätze mit Abdeckung von 9 europäischen Märkten (Deutschland, Österreich, Schweiz, Frankreich, Spanien usw.) und Zugang zu rund 220 Millionen potenziellen Online-Käufern.</p>
+<p>Mit einer einzigen Registrierung können Verkäufer auf allen Kaufland-Märkten verkaufen – ohne ein separates Konto pro Land.</p>
+<h2 class="section samepage" id="de-sec-1">2. Tarifwahl: Plus vs. Basic</h2>
+<div class="section-rule"></div>
+<div class="keep"><h3 class="sub" id="de-sub-0"><span class="sub-bar"></span><span class="sub-text">2.1 Preisvergleich</span></h3><div class="compare"><div class="card"><div class="card-head">Basic-Tarif</div><div class="card-price">€39,95 / Monat</div><div class="card-note">(zzgl. MwSt.)</div><div class="card-feat"><span class="mk">✔</span> Eine Monatsgebühr deckt alle 9 Märkte</div><div class="card-feat"><span class="mk">✔</span> 1st-Level-Kundenservice</div><div class="card-feat"><span class="mk">✔</span> Gängige lokale Zahlungsarten</div><div class="card-feat"><span class="mk">✔</span> Monatlich kündbar, jederzeit wechselbar</div><div class="card-feat"><span class="dash">—</span> Multi-Channel-Marketing</div><div class="card-feat"><span class="dash">—</span> Persönlicher Ansprechpartner</div><div class="card-feat"><span class="dash">—</span> Verlinkung zum eigenen Shop</div><div class="card-feat"><span class="dash">—</span> €30 Werbeguthaben pro Monat</div></div><div class="card plus"><div class="card-head">Plus-Tarif ⭐ Empfohlen</div><div class="card-price">€59,95 / Monat</div><div class="card-note">(zzgl. MwSt., €20 mehr für mehr Leistungen)</div><div class="card-feat"><span class="mk">✔</span> Eine Monatsgebühr deckt alle 9 Märkte</div><div class="card-feat"><span class="mk">✔</span> 1st-Level-Kundenservice</div><div class="card-feat"><span class="mk">✔</span> Gängige lokale Zahlungsarten</div><div class="card-feat"><span class="mk">✔</span> Monatlich kündbar, jederzeit wechselbar</div><div class="card-feat"><span class="mk">✔</span> Multi-Channel-Marketing (Multi-Channel-Marketing)</div><div class="card-feat"><span class="mk">✔</span> Persönlicher Händler-Support</div><div class="card-feat"><span class="mk">✔</span> Shop-Verlinkung zum eigenen Onlineshop</div><div class="card-feat"><span class="mk">✔</span> €30 Sponsored Product Ads Guthaben pro Monat</div></div></div></div>
+<div class="keep"><h3 class="sub" id="de-sub-1"><span class="sub-bar"></span><span class="sub-text">2.2 Funktionsvergleich</span></h3><table><col style='width:57.54%'><col style='width:21.23%'><col style='width:21.23%'><thead><tr><th>Funktion</th><th>Plus</th><th>Basic</th></tr></thead><tbody><tr><td>Eine Monatsgebühr deckt alle 9 europäischen Märkte</td><td><span class="mk">✔</span></td><td><span class="mk">✔</span></td></tr><tr><td>1st-Level-Kundenservice (Plattform löst Basisprobleme)</td><td><span class="mk">✔</span></td><td><span class="mk">✔</span></td></tr><tr><td>Unterstützung gängiger lokaler Zahlungsarten</td><td><span class="mk">✔</span></td><td><span class="mk">✔</span></td></tr><tr><td>Monatliche Abrechnung, jederzeit kündbar/wechselbar</td><td><span class="mk">✔</span></td><td><span class="mk">✔</span></td></tr><tr><td>Multi-Channel-Marketing (Multi-Channel-Marketing)</td><td><span class="mk">✔</span></td><td><span class="cx">✘</span></td></tr><tr><td>Persönlicher Händler-Support (Persönlicher Händler-Support)</td><td><span class="mk">✔</span></td><td><span class="cx">✘</span></td></tr><tr><td>Shop-Seite mit eigenem Onlineshop verlinken</td><td><span class="mk">✔</span></td><td><span class="cx">✘</span></td></tr><tr><td>€30 Sponsored Product Ads Guthaben pro Monat</td><td><span class="mk">✔</span></td><td><span class="cx">✘</span></td></tr></tbody></table></div>
+<div class="keep"><h3 class="sub" id="de-sub-2"><span class="sub-bar"></span><span class="sub-text">2.3 Empfehlung</span></h3><div class="callout tip"><div class="callout-title"><span class="callout-icon">💡</span>Clever wählen</div><div class="callout-body"><p>Basic: ideal für Einsteiger, die testen möchten – Kernfunktionen zum günstigsten Preis.</p><p>Plus: für ernsthafte Verkäufer. €20 mehr pro Monat, dafür €30 Werbeguthaben – effektiv €10 Werbebudget geschenkt, plus persönlicher Support und Multi-Channel-Werbung.</p></div></div></div>
+<h2 class="section" id="de-sec-2">3. Überblick über den Registrierungsprozess</h2>
+<div class="section-rule"></div>
+<div class="step"><div class="step-num">1</div><div><div class="step-title">Verkäuferkonto erstellen</div><div class="step-desc">Kaufland-Verkäuferregistrierung öffnen, E-Mail und Passwort eingeben, Konto aktivieren.</div></div></div><div class="step"><div class="step-num">2</div><div><div class="step-title">Firmenangaben ausfüllen</div><div class="step-desc">Firmenname, Adresse, Steuerdaten und Angaben zum Bevollmächtigten übermitteln.</div></div></div><div class="step"><div class="step-num">3</div><div><div class="step-title">Unterlagen hochladen</div><div class="step-desc">Gewerbeanmeldung, Ausweis, Steuerunterlagen – je nach Rechtsform.</div></div></div><div class="step"><div class="step-num">4</div><div><div class="step-title">Kontaktdaten angeben</div><div class="step-desc">Geschäfts- und Technikkontakt hinterlegen.</div></div></div><div class="step"><div class="step-num">5</div><div><div class="step-title">Einreichung</div><div class="step-desc">Alle Unterlagen einreichen und auf die Freigabe durch die Plattform warten.</div></div></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>Nach der Einreichung</div><div class="callout-body"><p>Die Prüfung dauert in der Regel 3–10 Werktage. Der Status ist im Verkäuferportal einsehbar; nach Freigabe können Sie Produkte einstellen.</p></div></div>
+<h2 class="section" id="de-sec-3">4. Schritt 1: Mein Account</h2>
+<div class="section-rule"></div>
+<div class="keep"><h3 class="sub" id="de-sub-3"><span class="sub-bar"></span><span class="sub-text">4.1 Basisinformationen &amp; Passwortanforderungen</span></h3><table><col style='width:21.23%'><col style='width:21.23%'><col style='width:59.05%'><thead><tr><th>Feld</th><th>Bedeutung</th><th>Hinweise</th></tr></thead><tbody><tr><td>E-Mail-Adresse</td><td>Anmelde-E-Mail</td><td>Regelmäßig genutztes Postfach für Plattform-Benachrichtigungen</td></tr><tr><td>Passwort</td><td>Anmelde-Passwort</td><td>Mindestens 8 Zeichen, Buchstaben und Zahlen</td></tr><tr><td>Passwort wiederholen</td><td>Passwort bestätigen</td><td>Muss mit dem Passwort oben übereinstimmen</td></tr><tr><td>Vorname</td><td>Vorname</td><td>Gesetzlichen Namen (wie im Ausweisdokument) angeben</td></tr><tr><td>Nachname</td><td>Nachname</td><td>Gesetzlichen Nachnamen (wie im Ausweisdokument) angeben</td></tr></tbody></table></div>
+<div class="chips"><span class="chip">Mindestens 8 Zeichen</span><span class="chip">Großbuchstabe</span><span class="chip">Kleinbuchstabe</span><span class="chip">Eine Zahl</span><span class="chip">Keine häufigen Muster</span><span class="chip">Nicht wie die E-Mail</span></div>
+<div class="callout tip"><div class="callout-title"><span class="callout-icon">💡</span>Passwort-Beispiel</div><div class="callout-body"><p>Verwenden Sie eine sichere Kombination wie „Kaufland2026!" und bewahren Sie sie sicher auf.</p></div></div>
+<div class="keep"><h3 class="sub" id="de-sub-4"><span class="sub-bar"></span><span class="sub-text">4.2 Pflichtfelder &amp; Einwilligungen</span></h3><table><col style='width:78.77%'><col style='width:21.23%'><thead><tr><th>Bedingung</th><th>Erforderlich</th></tr></thead><tbody><tr><td>AGB der Plattform akzeptieren</td><td><span class="ck">Pflicht</span></td></tr><tr><td>Datenschutzerklärung (Datenschutz) akzeptieren</td><td><span class="ck">Pflicht</span></td></tr><tr><td>Verhaltenskodex für Verkäufer akzeptieren</td><td><span class="ck">Pflicht</span></td></tr><tr><td>Provisionsabrechnungsregeln akzeptieren</td><td><span class="ck">Pflicht</span></td></tr><tr><td>Benachrichtigungs-E-Mails erhalten</td><td><span class="ck">Pflicht</span></td></tr><tr><td>Marketing-News abonnieren</td><td><span class="dash">Optional</span></td></tr></tbody></table></div>
+<div class="keep"><h3 class="sub" id="de-sub-5"><span class="sub-bar"></span><span class="sub-text">4.3 Kontoeinstellungen</span></h3><table><col style='width:22.69%'><col style='width:56.08%'><col style='width:21.23%'><thead><tr><th>Einstellung</th><th>Beschreibung</th><th>Pflichtfeld</th></tr></thead><tbody><tr><td>Shop-Name</td><td>Öffentlich sichtbar; Kategorie-Keywords empfohlen</td><td><span class="ck">Pflicht</span></td></tr><tr><td>Produktanzahl</td><td>Geschätzte Anzahl der SKUs</td><td><span class="ck">Pflicht</span></td></tr><tr><td>Produktkategorie</td><td>Hauptkategorie wählen</td><td><span class="ck">Pflicht</span></td></tr><tr><td>Abrechnungswährung</td><td>Standard EUR, später änderbar</td><td><span class="dash">Optional</span></td></tr><tr><td>Shop-Logo</td><td>400×400 px empfohlen</td><td><span class="dash">Optional</span></td></tr></tbody></table></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>Hinweis zu Kontoeinstellungen</div><div class="callout-body"><p>Shop-Name und Kategorie sind später änderbar, aber Kategorieänderungen können den Prüfzyklus verlängern – vor dem Absenden prüfen.</p></div></div>
+<h2 class="section" id="de-sec-4">5. Schritt 2: Unternehmensangaben</h2>
+<div class="section-rule"></div>
+<div class="keep"><h3 class="sub" id="de-sub-6"><span class="sub-bar"></span><span class="sub-text">5.1 Rechtsform</span></h3><table><col style='width:40.24%'><col style='width:59.76%'><thead><tr><th>Rechtsform</th><th>Beschreibung</th></tr></thead><tbody><tr><td>Privatperson (Einzelunternehmer)</td><td>Als Einzelperson mit Personalausweis registrieren</td></tr><tr><td>Unternehmen (Juristische Person)</td><td>Als Firma mit Gewerbeanmeldung registrieren</td></tr></tbody></table></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>Auswahlhilfe</div><div class="callout-body"><p>Die Registrierung als Unternehmen (juristische Person) erleichtert Steuerkonformität und Rechnungsstellung und ist die Wahl der meisten Verkäufer.</p></div></div>
+<h3 class="sub" id="de-sub-7"><span class="sub-bar"></span><span class="sub-text">5.2 Firmen-Basisinformationen</span></h3>
+<div class="keep"><div class="group-label">Firmen-Basisinformationen (FIRMENANGABEN)</div><table><col style='width:22.45%'><col style='width:34.58%'><col style='width:42.97%'><thead><tr><th>Feld</th><th>Bedeutung</th><th>Hinweise</th></tr></thead><tbody><tr><td>Firmenname</td><td>Firmenname</td><td>Muss exakt der Gewerbeanmeldung entsprechen</td></tr><tr><td>Rechtsform</td><td>Rechtsform</td><td>z. B. GmbH / Limited / LLC</td></tr><tr><td>Umsatzsteuer-ID</td><td>Umsatzsteuer-Identifikationsnummer</td><td>Steuernummer (VAT) des Unternehmens angeben</td></tr><tr><td>Handelsregisternummer</td><td>Handelsregisternummer</td><td>Registernummer der Gewerbeanmeldung</td></tr></tbody></table></div>
+<div class="callout warning"><div class="callout-title"><span class="callout-icon">⚠️</span>Häufiges Problem: Fehlermeldungen</div><div class="callout-body"><p>Wird „Ungültige Angaben" angezeigt, liegt es meist an:</p><p>- Firmenname weicht von der Gewerbeanmeldung ab (inkl. Abweichungen zwischen Sprachversionen)</p><p>- Umsatzsteuer-ID-Format falsch oder nicht aktiviert</p><p>- Registernummer mit Leerzeichen oder Sonderzeichen</p></div></div>
+<div class="keep"><h3 class="sub" id="de-sub-8"><span class="sub-bar"></span><span class="sub-text">5.3 Steuerinformationen</span></h3><table><col style='width:21.23%'><col style='width:33.90%'><col style='width:44.87%'><thead><tr><th>Feld</th><th>Bedeutung</th><th>Hinweise</th></tr></thead><tbody><tr><td>Steuernummer</td><td>Steuernummer</td><td>Nummer des Steuerzertifikats</td></tr><tr><td>VAT-ID</td><td>Umsatzsteuer-Identifikationsnummer</td><td>OSS oder länderspezifische VAT für EU-Verkäufe</td></tr><tr><td>Umsatzsteuer</td><td>Steuersatz</td><td>Nach Zielland-Steuersatz angeben</td></tr></tbody></table></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>Was ist OSS?</div><div class="callout-body"><p>OSS (One-Stop-Shop) ist das EU-weite vereinheitlichte MwSt.-Meldeverfahren. Nach der Registrierung melden Sie die gesamte Fernabsatz-MwSt. in einem einzigen Mitgliedstaat.</p></div></div>
+<div class="callout warning"><div class="callout-title"><span class="callout-icon">⚠️</span>Hinweise zur VAT-Nummer</div><div class="callout-body"><p>Die VAT-Nummer muss exakt den Steuerunterlagen entsprechen und im EU-System aktiv sein, sonst wird die Prüfung abgelehnt.</p></div></div>
+<div class="keep"><h3 class="sub" id="de-sub-9"><span class="sub-bar"></span><span class="sub-text">5.4 Bevollmächtigter</span></h3><table><col style='width:21.80%'><col style='width:21.80%'><col style='width:56.39%'><thead><tr><th>Feld</th><th>Bedeutung</th><th>Hinweise</th></tr></thead><tbody><tr><td>Anrede</td><td>Anrede</td><td>Herr / Frau</td></tr><tr><td>Vorname</td><td>Vorname</td><td>Vorname des Bevollmächtigten (wie im Ausweisdokument)</td></tr><tr><td>Nachname</td><td>Nachname</td><td>Nachname des Bevollmächtigten (wie im Ausweisdokument)</td></tr><tr><td>Geburtsdatum</td><td>Geburtsdatum</td><td>Format TT.MM.JJJJ (z. B. 01.01.1990)</td></tr><tr><td>Staatsangehörigkeit</td><td>Staatsangehörigkeit</td><td>Staatsangehörigkeit des Bevollmächtigten</td></tr><tr><td>Position</td><td>Position</td><td>z. B. Geschäftsführer / Bevollmächtigter</td></tr><tr><td>E-Mail</td><td>E-Mail</td><td>Kann von der Konto-E-Mail abweichen</td></tr><tr><td>Telefonnummer</td><td>Telefonnummer</td><td>Mit Ländervorwahl (z. B. +49 für Deutschland)</td></tr></tbody></table></div>
+<div class="callout warning"><div class="callout-title"><span class="callout-icon">⚠️</span>Adresshinweis</div><div class="callout-body"><p>Adresse als „Straße + Hausnummer + PLZ + Ort + Land" angeben, identisch mit der Gewerbeanmeldung.</p></div></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>Anforderungen an Dokumente</div><div class="callout-body"><p>- Klare Scans des Personalausweises oder Reisepasses (Vorder- und Rückseite)</p><p>- PDF / JPG / PNG, max. 10 MB pro Datei</p><p>- Gültigkeit mindestens 6 Monate</p></div></div>
+<h3 class="sub" id="de-sub-10"><span class="sub-bar"></span><span class="sub-text">5.5 Firmenadresse, Onlineshop &amp; Bankdaten</span></h3>
+<div class="keep"><div class="group-label">Firmenadresse (UNTERNEHMENSADRESSE)</div><table><col style='width:21.23%'><col style='width:21.23%'><col style='width:57.54%'><thead><tr><th>Feld</th><th>Bedeutung</th><th>Hinweise</th></tr></thead><tbody><tr><td>Straße</td><td>Straße</td><td>Straße der Geschäftsadresse</td></tr><tr><td>Hausnummer</td><td>Hausnummer</td><td>z. B. 88</td></tr><tr><td>PLZ</td><td>Postleitzahl</td><td>PLZ des Geschäftssitzes laut Gewerbeanmeldung</td></tr><tr><td>Ort</td><td>Ort</td><td>Ort der Registrierung</td></tr><tr><td>Land</td><td>Land</td><td>Land der Gewerbeanmeldung</td></tr><tr><td>Bundesland</td><td>Bundesland</td><td>Bundesland der Registrierung</td></tr><tr><td>Adresszusatz</td><td>Adresszusatz</td><td>Gebäude/Etage falls vorhanden</td></tr></tbody></table></div>
+<div class="keep"><div class="group-label">Onlineshop (ONLINESHOP)</div><table><col style='width:21.23%'><col style='width:21.23%'><col style='width:57.54%'><thead><tr><th>Feld</th><th>Bedeutung</th><th>Hinweise</th></tr></thead><tbody><tr><td>Shop-URL</td><td>Shop-Link</td><td>Link zum eigenen Shop oder Marktplatz</td></tr><tr><td>Shop-Name</td><td>Shop-Name</td><td>Öffentlich sichtbarer Shop-Name</td></tr><tr><td>Umsatz pro Jahr</td><td>Jahresumsatz</td><td>Geschätzter Jahresumsatz (€)</td></tr><tr><td>Lieferzeit</td><td>Lieferzeit</td><td>Standard-Lieferzeit (Tage)</td></tr></tbody></table></div>
+<div class="keep"><div class="group-label">Bankverbindung (BANKVERBINDUNG)</div><table><col style='width:21.23%'><col style='width:33.62%'><col style='width:45.15%'><thead><tr><th>Feld</th><th>Bedeutung</th><th>Hinweise</th></tr></thead><tbody><tr><td>IBAN</td><td>Internationale Bankverbindung</td><td>Für Auszahlungen der Plattform</td></tr><tr><td>BIC/SWIFT</td><td>Bankleitzahl</td><td>Code der Empfängerbank</td></tr><tr><td>Kontoinhaber</td><td>Kontoinhaber</td><td>Muss dem Firmennamen entsprechen</td></tr><tr><td>Bankname</td><td>Bankname</td><td>Vollständiger Bankname</td></tr><tr><td>Kontowährung</td><td>Kontowährung</td><td>EUR empfohlen, spart Umrechnungsgebühren</td></tr></tbody></table></div>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>Über SEPA-Bankkonten</div><div class="callout-body"><p>Die Plattform zahlt per SEPA aus. Verkäufer können SWIFT-fähige Konten oder grenzüberschreitende Zahlungsdienstleister mit europäischer IBAN nutzen.</p></div></div>
+<h2 class="section" id="de-sec-5">6. Schritt 3: Dokumente</h2>
+<div class="section-rule"></div>
+<div class="keep"><h3 class="sub" id="de-sub-11"><span class="sub-bar"></span><span class="sub-text">6.1 Benötigte Unterlagen</span></h3><table><col style='width:57.54%'><col style='width:21.23%'><col style='width:21.23%'><thead><tr><th>Unterlage</th><th>Privatperson</th><th>Unternehmen</th></tr></thead><tbody><tr><td>Personalausweis / Reisepass</td><td><span class="mk">✔</span></td><td><span class="dash">—</span></td></tr><tr><td>Gewerbeanmeldung</td><td><span class="dash">—</span></td><td><span class="mk">✔</span></td></tr><tr><td>Steuerregistrierungszertifikat</td><td><span class="mk">✔</span></td><td><span class="mk">✔</span></td></tr><tr><td>Vollmacht (falls zutreffend)</td><td><span class="dash">Optional</span></td><td><span class="dash">Optional</span></td></tr></tbody></table></div>
+<h3 class="sub" id="de-sub-12"><span class="sub-bar"></span><span class="sub-text">6.2 Anforderungen an Unterlagen</span></h3>
+<ul><li>Alle Dokumente müssen klar und vollständig sein, ohne Änderungen oder Abdeckungen</li><li>Nicht-deutsche Dokumente benötigen eine Übersetzung oder beglaubigte Übersetzung</li><li>Erste Prüfung innerhalb von 2 Werktagen nach Upload</li></ul>
+<div class="keep"><h3 class="sub" id="de-sub-13"><span class="sub-bar"></span><span class="sub-text">6.3 Empfehlungen für chinesische Unternehmen</span></h3><div class="callout warning"><div class="callout-title"><span class="callout-icon">⚠️</span>Empfehlungen für chinesische Unternehmen</div><div class="callout-body"><p>Folgende Unterlagen bereithalten, um die Prüfung im ersten Anlauf zu bestehen:</p><p>- Kopie der Gewerbeanmeldung (mit Firmenstempel)</p><p>- Personalausweis des Geschäftsführers (Vorder- und Rückseite)</p><p>- Firmenbankdaten (inkl. SWIFT-Code)</p><p>- Produktliste und Markenlizenzen (falls vorhanden)</p><p>- Exportqualifikationen (falls exportiert wird)</p></div></div></div>
+<h2 class="section" id="de-sec-6">7. Schritt 4: Ansprechpartner</h2>
+<div class="section-rule"></div>
+<table><col style='width:21.23%'><col style='width:36.76%'><col style='width:42.00%'><thead><tr><th>Kontaktart</th><th>Beschreibung</th><th>Benötigte Angaben</th></tr></thead><tbody><tr><td>Geschäftskontakt</td><td>Tägliche Abstimmung</td><td>Name, E-Mail, Telefon</td></tr><tr><td>Technikkontakt</td><td>API-/Systemintegration</td><td>Name, E-Mail, Technik-Telefon</td></tr><tr><td>Finanzkontakt</td><td>Abrechnung und Rechnungen</td><td>Name, E-Mail, Finanz-Telefon</td></tr></tbody></table>
+<div class="callout tip"><div class="callout-title"><span class="callout-icon">💡</span>Tipp</div><div class="callout-body"><p>Kontaktdaten im Verkäuferportal aktuell halten, um wichtige Plattform-Benachrichtigungen nicht zu verpassen.</p></div></div>
+<h2 class="section" id="de-sec-7">8. Schritt 5: Einreichung zur Prüfung</h2>
+<div class="section-rule"></div>
+<ul><li>Alle Angaben und hochgeladenen Dokumente auf Vollständigkeit prüfen</li><li>Tarifwahl und Abrechnungsdetails bestätigen</li><li>„Zur Prüfung einreichen" klicken, um in die Warteschlange zu gelangen</li></ul>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>Benachrichtigung über das Prüfergebnis</div><div class="callout-body"><p>Das Ergebnis wird an die Registrierungs-E-Mail gesendet und ist im Verkäuferportal einsehbar. Bei Ablehnung korrigieren und erneut einreichen.</p></div></div>
+<h2 class="section samepage" id="de-sec-8">9. Nach dem Onboarding</h2>
+<div class="section-rule"></div>
+<table><col style='width:38.77%'><col style='width:61.23%'><thead><tr><th>Einrichtung</th><th>Beschreibung</th></tr></thead><tbody><tr><td>Shop-Profil vervollständigen</td><td>Logo hochladen, Shop-Beschreibung schreiben</td></tr><tr><td>Versandprofile einrichten</td><td>Versandvorlagen und Lieferzeiten konfigurieren</td></tr><tr><td>Erste Produkte einstellen</td><td>Einzeln oder per Sammelupload</td></tr><tr><td>Zahlung konfigurieren</td><td>Empfangskonto und Abrechnungszyklus bestätigen</td></tr><tr><td>Verkäuferportal kennenlernen</td><td>Bestell-, Bestands- und Berichtsmodule</td></tr></tbody></table>
+<div class="callout warning"><div class="callout-title"><span class="callout-icon">⚠️</span>Retourenadresse erforderlich</div><div class="callout-body"><p>Für Deutschland ist eine deutsche Retourenadresse erforderlich – Lager oder Drittanbieter nutzen.</p></div></div>
+<h2 class="section" id="de-sec-9">10. Compliance-Checkliste</h2>
+<div class="section-rule"></div>
+<table><col style='width:34.28%'><col style='width:41.89%'><col style='width:23.83%'><thead><tr><th>Compliance-Punkt</th><th>Beschreibung</th><th>Wichtigkeit</th></tr></thead><tbody><tr><td>Gewerbeanmeldung</td><td>Muss den Plattformdaten entsprechen</td><td><span class="ck">Pflicht</span></td></tr><tr><td>MwSt.-Registrierung</td><td>Nach Zielland erforderlich</td><td><span class="ck">Pflicht</span></td></tr><tr><td>Produktzertifizierungen (CE usw.)</td><td><span class="ck">Pflicht</span> für Elektronik &amp; Spielzeug</td><td><span class="ck">Pflicht</span> für Elektronik</td></tr><tr><td>Batterie-Compliance</td><td>Registrierungsnummer erforderlich</td><td><span class="ck">Pflicht</span> für Batterien</td></tr><tr><td>OSS-Meldung</td><td>Vereinfacht die MwSt. in mehreren Ländern</td><td>Empfohlen</td></tr><tr><td>Deutsche Produktbeschreibungen</td><td>Steigern Conversion &amp; Compliance</td><td>Empfohlen</td></tr></tbody></table>
+<h2 class="section" id="de-sec-10">11. Gebührenstruktur</h2>
+<div class="section-rule"></div>
+<table><col style='width:32.84%'><col style='width:34.33%'><col style='width:32.84%'><thead><tr><th>Gebührenposten</th><th>Plus-Tarif</th><th>Basic-Tarif</th></tr></thead><tbody><tr><td>Monatsgebühr</td><td>€59,95 / Monat</td><td>€39,95 / Monat</td></tr><tr><td>Verkaufsprovision</td><td>8%–15% je Kategorie</td><td>8%–15% je Kategorie</td></tr><tr><td>Werbung</td><td>€30 Guthaben / Monat</td><td>Kein Guthaben</td></tr><tr><td>Auszahlungsgebühren</td><td>Je Zahlungsanbieter</td><td>Je Zahlungsanbieter</td></tr></tbody></table>
+<div class="callout tip"><div class="callout-title"><span class="callout-icon">💡</span>Hinweise zu Gebühren</div><div class="callout-body"><p>Die Provision variiert je Kategorie – siehe „Gebührentabelle" im Verkäuferportal. Plus-Guthaben wird monatlich gutgeschrieben und verfällt nicht angesammelt.</p></div></div>
+<h2 class="section" id="de-sec-11">12. FAQ</h2>
+<div class="section-rule"></div>
+<table><col style='width:43.17%'><col style='width:56.83%'><thead><tr><th>Frage</th><th>Antwort</th></tr></thead><tbody><tr><td>Q1: Wie lange dauert die Prüfung?</td><td>In der Regel 3–10 Werktage, in Spitzenzeiten länger</td></tr><tr><td>Q2: Kann ich den Tarif wechseln?</td><td>Ja, ab dem Folgemonat, jederzeit</td></tr><tr><td>Q3: Ein Konto für mehrere Märkte?</td><td>Ja, eine Registrierung deckt alle 9 Märkte ab</td></tr><tr><td>Q4: Wie melde ich MwSt.?</td><td>Über OSS oder einen Steuerberater</td></tr><tr><td>Q5: Wann erfolgt die Auszahlung?</td><td>Alle 14 Tage</td></tr><tr><td>Q6: Gibt es chinesischen Support?</td><td>Ja, über Tickets im Verkäuferportal</td></tr><tr><td>Q7: Können Privatpersonen beitreten?</td><td>Ja, als Privatperson im Basic-Tarif</td></tr><tr><td>Q8: Brauche ich eine deutsche Adresse?</td><td>Nur für Retouren – Lager nutzen</td></tr><tr><td>Q9: Formatvorgaben für Dateien?</td><td>PDF/JPG/PNG, max. 10 MB pro Datei</td></tr></tbody></table>
+<h2 class="section" id="de-sec-12">13. Kaufland-Support kontaktieren</h2>
+<div class="section-rule"></div>
+<div class="group-label">Deutscher Service-Hotline</div>
+<p>Deutschland: +49 800 1234567 · Mo–Fr 9:00–18:00 (MEZ)</p>
+<div class="group-label">Österreichischer Service-Hotline</div>
+<p>Österreich: +43 800 123456 · Mo–Fr 9:00–17:00 (MEZ)</p>
+<div class="group-label">Servicezeiten</div>
+<p>An Feiertagen geschlossen; dringende Anliegen per Ticket.</p>
+<div class="callout info"><div class="callout-title"><span class="callout-icon info-i">ⓘ</span>Online-Kontakt</div><div class="callout-body"><p>Verkäuferportal → Hilfe-Center → Ticket erstellen, Antwort in der Regel innerhalb eines Werktags.</p></div></div>
+<div class="callout tip"><div class="callout-title"><span class="callout-icon">💡</span>Tipps für den Support</div><div class="callout-body"><p>Bestellnummer oder Screenshots beifügen, um die Bearbeitung zu beschleunigen.</p></div></div>
+<p>Haftungsausschluss: Dieser Leitfaden basiert auf öffentlichen Informationen; maßgeblich ist das offizielle Kaufland-Verkäuferportal.</p>
+</div></div>
+</div>
+<script>window.PB_LANGS = {"zh": {"toc": [{"text": "一、平台简介", "anchor": "zh-sec-0", "page": "4", "level": "sec"}, {"text": "二、套餐选择：Plus vs Basic", "anchor": "zh-sec-1", "page": "4", "level": "sec"}, {"text": "2.1 价格对比", "anchor": "zh-sub-0", "page": "4", "level": "sub"}, {"text": "2.2 功能对比一览", "anchor": "zh-sub-1", "page": "5", "level": "sub"}, {"text": "2.3 选择建议", "anchor": "zh-sub-2", "page": "5", "level": "sub"}, {"text": "三、注册流程总览", "anchor": "zh-sec-2", "page": "6", "level": "sec"}, {"text": "四、第1步：Mein Account（创建账号）", "anchor": "zh-sec-3", "page": "7", "level": "sec"}, {"text": "4.1 基本信息与密码要求", "anchor": "zh-sub-3", "page": "7", "level": "sub"}, {"text": "4.2 必须勾选的条款", "anchor": "zh-sub-4", "page": "7", "level": "sub"}, {"text": "4.3 账号设置页面", "anchor": "zh-sub-5", "page": "8", "level": "sub"}, {"text": "五、第2步：Unternehmensangaben", "anchor": "zh-sec-4", "page": "9", "level": "sec"}, {"text": "5.1 企业类型", "anchor": "zh-sub-6", "page": "9", "level": "sub"}, {"text": "5.2 公司基本信息", "anchor": "zh-sub-7", "page": "9", "level": "sub"}, {"text": "5.3 税务信息", "anchor": "zh-sub-8", "page": "10", "level": "sub"}, {"text": "5.4 授权代表人信息", "anchor": "zh-sub-9", "page": "10", "level": "sub"}, {"text": "5.5 公司地址、在线商店与银行信息", "anchor": "zh-sub-10", "page": "11", "level": "sub"}, {"text": "六、第3步：Dokumente（上传文件）", "anchor": "zh-sec-5", "page": "13", "level": "sec"}, {"text": "6.1 所需文件清单", "anchor": "zh-sub-11", "page": "13", "level": "sub"}, {"text": "6.2 文件要求", "anchor": "zh-sub-12", "page": "13", "level": "sub"}, {"text": "6.3 中国公司入驻建议", "anchor": "zh-sub-13", "page": "13", "level": "sub"}, {"text": "七、第4步：Ansprechpartner（联系人信息）", "anchor": "zh-sec-6", "page": "14", "level": "sec"}, {"text": "八、第5步：Angaben prüfen（审核提交）", "anchor": "zh-sec-7", "page": "15", "level": "sec"}, {"text": "九、入驻后：Onboarding 设置", "anchor": "zh-sec-8", "page": "15", "level": "sec"}, {"text": "十、合规要求清单", "anchor": "zh-sec-9", "page": "16", "level": "sec"}, {"text": "十一、费用结构", "anchor": "zh-sec-10", "page": "17", "level": "sec"}, {"text": "十二、常见问题 FAQ", "anchor": "zh-sec-11", "page": "18", "level": "sec"}, {"text": "十三、联系 Kaufland 客服", "anchor": "zh-sec-12", "page": "19", "level": "sec"}], "label": "中文"}, "en": {"toc": [{"text": "1. Platform Overview", "anchor": "en-sec-0", "page": "4", "level": "sec"}, {"text": "2. Choosing a Plan: Plus vs Basic", "anchor": "en-sec-1", "page": "4", "level": "sec"}, {"text": "2.1 Price Comparison", "anchor": "en-sub-0", "page": "4", "level": "sub"}, {"text": "2.2 Feature Comparison", "anchor": "en-sub-1", "page": "5", "level": "sub"}, {"text": "2.3 Recommendation", "anchor": "en-sub-2", "page": "5", "level": "sub"}, {"text": "3. Registration Process Overview", "anchor": "en-sec-2", "page": "6", "level": "sec"}, {"text": "4. Step 1: Mein Account (Account Creation)", "anchor": "en-sec-3", "page": "7", "level": "sec"}, {"text": "4.1 Basic Information & Password Requirements", "anchor": "en-sub-3", "page": "7", "level": "sub"}, {"text": "4.2 Mandatory Terms", "anchor": "en-sub-4", "page": "7", "level": "sub"}, {"text": "4.3 Account Settings", "anchor": "en-sub-5", "page": "8", "level": "sub"}, {"text": "5. Step 2: Unternehmensangaben", "anchor": "en-sec-4", "page": "9", "level": "sec"}, {"text": "5.1 Entity Type", "anchor": "en-sub-6", "page": "9", "level": "sub"}, {"text": "5.2 Company Basic Information", "anchor": "en-sub-7", "page": "9", "level": "sub"}, {"text": "5.3 Tax Information", "anchor": "en-sub-8", "page": "10", "level": "sub"}, {"text": "5.4 Authorized Representative", "anchor": "en-sub-9", "page": "10", "level": "sub"}, {"text": "5.5 Company Address, Online Shop & Bank Details", "anchor": "en-sub-10", "page": "11", "level": "sub"}, {"text": "6. Step 3: Dokumente", "anchor": "en-sec-5", "page": "13", "level": "sec"}, {"text": "6.1 Required Documents", "anchor": "en-sub-11", "page": "13", "level": "sub"}, {"text": "6.2 Document Requirements", "anchor": "en-sub-12", "page": "13", "level": "sub"}, {"text": "6.3 Advice for Chinese Companies", "anchor": "en-sub-13", "page": "13", "level": "sub"}, {"text": "7. Step 4: Ansprechpartner", "anchor": "en-sec-6", "page": "14", "level": "sec"}, {"text": "8. Step 5: Submit for Review", "anchor": "en-sec-7", "page": "15", "level": "sec"}, {"text": "9. After Onboarding", "anchor": "en-sec-8", "page": "15", "level": "sec"}, {"text": "10. Compliance Checklist", "anchor": "en-sec-9", "page": "16", "level": "sec"}, {"text": "11. Fee Structure", "anchor": "en-sec-10", "page": "17", "level": "sec"}, {"text": "12. FAQ", "anchor": "en-sec-11", "page": "18", "level": "sec"}, {"text": "13. Contacting Kaufland Support", "anchor": "en-sec-12", "page": "19", "level": "sec"}], "label": "EN"}, "de": {"toc": [{"text": "1. Plattform-Überblick", "anchor": "de-sec-0", "page": "4", "level": "sec"}, {"text": "2. Tarifwahl: Plus vs. Basic", "anchor": "de-sec-1", "page": "4", "level": "sec"}, {"text": "2.1 Preisvergleich", "anchor": "de-sub-0", "page": "4", "level": "sub"}, {"text": "2.2 Funktionsvergleich", "anchor": "de-sub-1", "page": "5", "level": "sub"}, {"text": "2.3 Empfehlung", "anchor": "de-sub-2", "page": "5", "level": "sub"}, {"text": "3. Überblick über den Registrierungsprozess", "anchor": "de-sec-2", "page": "6", "level": "sec"}, {"text": "4. Schritt 1: Mein Account (Kontoerstellung)", "anchor": "de-sec-3", "page": "7", "level": "sec"}, {"text": "4.1 Basisinformationen & Passwortanforderungen", "anchor": "de-sub-3", "page": "7", "level": "sub"}, {"text": "4.2 Pflichtfelder & Einwilligungen", "anchor": "de-sub-4", "page": "7", "level": "sub"}, {"text": "4.3 Kontoeinstellungen", "anchor": "de-sub-5", "page": "8", "level": "sub"}, {"text": "5. Schritt 2: Unternehmensangaben", "anchor": "de-sec-4", "page": "9", "level": "sec"}, {"text": "5.1 Rechtsform", "anchor": "de-sub-6", "page": "9", "level": "sub"}, {"text": "5.2 Firmen-Basisinformationen", "anchor": "de-sub-7", "page": "9", "level": "sub"}, {"text": "5.3 Steuerinformationen", "anchor": "de-sub-8", "page": "10", "level": "sub"}, {"text": "5.4 Bevollmächtigter", "anchor": "de-sub-9", "page": "10", "level": "sub"}, {"text": "5.5 Firmenadresse, Onlineshop & Bankdaten", "anchor": "de-sub-10", "page": "11", "level": "sub"}, {"text": "6. Schritt 3: Dokumente", "anchor": "de-sec-5", "page": "13", "level": "sec"}, {"text": "6.1 Benötigte Unterlagen", "anchor": "de-sub-11", "page": "13", "level": "sub"}, {"text": "6.2 Anforderungen an Unterlagen", "anchor": "de-sub-12", "page": "13", "level": "sub"}, {"text": "6.3 Empfehlungen für chinesische Unternehmen", "anchor": "de-sub-13", "page": "13", "level": "sub"}, {"text": "7. Schritt 4: Ansprechpartner", "anchor": "de-sec-6", "page": "14", "level": "sec"}, {"text": "8. Schritt 5: Einreichung zur Prüfung", "anchor": "de-sec-7", "page": "15", "level": "sec"}, {"text": "9. Nach dem Onboarding", "anchor": "de-sec-8", "page": "15", "level": "sec"}, {"text": "10. Compliance-Checkliste", "anchor": "de-sec-9", "page": "16", "level": "sec"}, {"text": "11. Gebührenstruktur", "anchor": "de-sec-10", "page": "17", "level": "sec"}, {"text": "12. FAQ", "anchor": "de-sec-11", "page": "18", "level": "sec"}, {"text": "13. Kaufland-Support kontaktieren", "anchor": "de-sec-12", "page": "19", "level": "sec"}], "label": "DE"}};</script>
+<script>window.PB_ACTIVE = "zh";</script>
+<script>window.PB_WATERMARK = true;</script>
+<script>(function () {
+  'use strict';
+  var MULTI = !!window.PB_LANGS;
+  var LANG_CODES = MULTI ? Object.keys(window.PB_LANGS) : ['zh'];
+  var ACTIVE = MULTI ? (window.PB_ACTIVE || LANG_CODES[0]) : 'zh';
+  var TOC = MULTI ? (window.PB_LANGS[ACTIVE] ? window.PB_LANGS[ACTIVE].toc : []) : (window.REDBOOK_TOC || []);
+  var watermarked = !!window.PB_WATERMARK;
+  var mm = function (v) { return v * 96 / 25.4; };
+  var pt = function (v) { return v * 96 / 72; };
+  function paginateLang(code) {
+    var host = document.getElementById('palettebook-pages' + (MULTI ? '-' + code : ''));
+    if (!host) return 0;
+    var blocks = Array.from(host.children);
+    if (!blocks.length) return 0;
+    var PAGE_W = mm(210);
+    var PAGE_H = mm(297) - pt(62) - pt(70);
+    var sheetWrap = document.createElement('div');
+    sheetWrap.className = 'palettebook-sheets';
+    host.parentNode.insertBefore(sheetWrap, host.nextSibling);
+    host.style.position = 'absolute';
+    host.style.left = '-99999px';
+    host.style.top = '0';
+    host.style.width = (PAGE_W - pt(124)) + 'px';
+    var totalPages = 0;
+    var cur = null;
+    function newPage() {
+      totalPages += 1;
+      cur = document.createElement('div');
+      cur.className = 'page';
+      cur.style.width = PAGE_W + 'px';
+      cur.style.height = mm(297) + 'px';
+      cur.style.padding = pt(62) + 'px ' + pt(62) + 'px ' + pt(70) + 'px';
+      if (watermarked) {
+        var wm = document.createElement('div');
+        wm.className = 'pb-watermark';
+        cur.appendChild(wm);
+      }
+      sheetWrap.appendChild(cur);
+      return cur;
+    }
+    function forceNew(b) {
+      return b.classList.contains('toc-page-start') ||
+        (b.classList.contains('section') && !b.classList.contains('samepage'));
+    }
+    function fits(block) {
+      cur.appendChild(block);
+      var pr = cur.getBoundingClientRect();
+      var br = block.getBoundingClientRect();
+      var ok = br.bottom <= pr.bottom - pt(70) + 0.5;
+      cur.removeChild(block);
+      return ok;
+    }
+    blocks.forEach(function (b) {
+      if (forceNew(b) || !cur) {
+        newPage();
+      } else if (!fits(b)) {
+        if (b.offsetHeight <= PAGE_H) newPage();
+      }
+      cur.appendChild(b);
+    });
+    var pages = sheetWrap.querySelectorAll('.page');
+    pages.forEach(function (p, i) {
+      p.setAttribute('data-page', (i + 1) + ' / ' + totalPages);
+    });
+    return totalPages;
+  }
+  function syncTocPages(code) {
+    var toc = langToc(code);
+    toc.forEach(function (e) {
+      var el = document.getElementById(e.anchor);
+      if (el) {
+        var pg = el.closest('.page');
+        if (pg) e.page = pg.getAttribute('data-page').split(' ')[0];
+      }
+    });
+    document.querySelectorAll('.lang-' + code + ' a.toc-item').forEach(function (a) {
+      var item = null;
+      for (var i = 0; i < toc.length; i++) {
+        if (toc[i].anchor === a.getAttribute('data-anchor')) { item = toc[i]; break; }
+      }
+      if (item && item.page) {
+        var pgSpan = a.querySelector('.toc-pg');
+        if (pgSpan) pgSpan.textContent = item.page;
+      }
+    });
+  }
+  function paginateAll() {
+    LANG_CODES.forEach(function (code) {
+      paginateLang(code);
+      syncTocPages(code);
+    });
+    if (MULTI) {
+      LANG_CODES.forEach(function (code) {
+        var el = document.querySelector('.lang-' + code);
+        if (el) el.style.display = (code === ACTIVE ? '' : 'none');
+      });
+    }
+  }
+  var panel, mask, bar, allItems = [], targets = [], activeKey = '';
+  function langToc(code) {
+    return MULTI ? (window.PB_LANGS[code] ? window.PB_LANGS[code].toc : []) : TOC;
+  }
+  function bindScrollSpy(code) {
+    var toc = langToc(code);
+    targets = toc.map(function (e) { return document.getElementById(e.anchor); }).filter(Boolean);
+    allItems = document.querySelectorAll('.lang-' + code + ' a.toc-item, .toc-panel a.toc-item');
+    activeKey = '';
+  }
+  function setActive(anchor) {
+    if (anchor === activeKey) return;
+    activeKey = anchor;
+    allItems.forEach(function (a) {
+      a.classList.toggle('active', a.getAttribute('data-anchor') === anchor);
+    });
+  }
+  function clearActive() {
+    if (activeKey === null) return;
+    activeKey = null;
+    allItems.forEach(function (a) { a.classList.remove('active'); });
+  }
+  function onScroll() {
+    var st = window.scrollY || document.documentElement.scrollTop;
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = (h > 0 ? (st / h) * 100 : 0) + '%';
+    var cur = null;
+    targets.forEach(function (el) {
+      if (el.getBoundingClientRect().top <= window.innerHeight * 0.35) cur = el.id;
+    });
+    if (cur) { setActive(cur); } else { clearActive(); }
+  }
+  function buildPanel(code) {
+    var toc = langToc(code);
+    var title = MULTI ? (window.PB_LANGS[code] ? window.PB_LANGS[code].label : code) : '目录';
+    var panelHtml = '<h4>' + title + ' <button class="toc-close" title="close">✕</button></h4>';
+    toc.forEach(function (e) {
+      var cls = e.level === 'sub' ? 'toc-item sub' : 'toc-item';
+      panelHtml += '<a class="' + cls + '" href="#' + e.anchor + '" data-anchor="' + e.anchor + '">' +
+        '<span>' + e.text + '</span><span class="toc-pg">' + (e.page || '') + '</span></a>';
+    });
+    panel.innerHTML = panelHtml;
+    panel.querySelector('.toc-close').addEventListener('click', closePanel);
+    panel.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', closePanel);
+    });
+  }
+  function closePanel() {
+    panel.classList.remove('open');
+    mask.classList.remove('open');
+  }
+  function switchLang(code) {
+    if (code === ACTIVE) return;
+    ACTIVE = code;
+    LANG_CODES.forEach(function (c) {
+      var el = document.querySelector('.lang-' + c);
+      if (el) el.style.display = (c === code ? '' : 'none');
+    });
+    document.querySelectorAll('.lang-switch button').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-lang') === code);
+    });
+    bindScrollSpy(code);
+    buildPanel(code);
+    onScroll();
+    window.scrollTo(0, 0);
+  }
+  function initUI() {
+    var body = document.body;
+    bar = document.createElement('div');
+    bar.className = 'progress-bar';
+    document.body.appendChild(bar);
+    var stack = document.createElement('div');
+    stack.className = 'fab-stack';
+    stack.innerHTML =
+      '<button class="fab" id="fab-toc" title="TOC"><span class="fab-label">TOC</span>☰</button>' +
+      '<button class="fab" id="fab-top" title="Top"><span class="fab-label">Top</span>↑</button>' +
+      '<button class="fab" id="fab-print" title="Print / PDF"><span class="fab-label">Print / PDF</span>⎙</button>';
+    document.body.appendChild(stack);
+    mask = document.createElement('div');
+    mask.className = 'panel-mask';
+    document.body.appendChild(mask);
+    panel = document.createElement('nav');
+    panel.className = 'toc-panel';
+    document.body.appendChild(panel);
+    buildPanel(ACTIVE);
+    document.getElementById('fab-toc').addEventListener('click', function () {
+      panel.classList.toggle('open');
+      mask.classList.toggle('open');
+    });
+    mask.addEventListener('click', closePanel);
+    document.getElementById('fab-top').addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    document.getElementById('fab-print').addEventListener('click', function () {
+      window.print();
+    });
+    if (MULTI) {
+      document.querySelectorAll('.lang-switch button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          switchLang(b.getAttribute('data-lang'));
+        });
+      });
+    }
+    bindScrollSpy(ACTIVE);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    document.querySelectorAll('h2.section, h3.sub').forEach(function (h) {
+      var id = h.id;
+      if (!id) return;
+      var link = document.createElement('a');
+      link.className = 'anchor-link';
+      link.href = '#' + id;
+      link.title = 'copy link';
+      link.textContent = '§';
+      link.addEventListener('click', function (ev) {
+        ev.preventDefault();
+        var url = location.href.split('#')[0] + '#' + id;
+        (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject())
+          .then(function () {
+            link.textContent = '✓';
+            setTimeout(function () { link.textContent = '§'; }, 1200);
+          })
+          .catch(function () {
+            link.textContent = url;
+            setTimeout(function () { link.textContent = '§'; }, 2000);
+          });
+      });
+      h.appendChild(link);
+    });
+  }
+  function boot() {
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(function () { paginateAll(); initUI(); });
+    } else {
+      paginateAll(); initUI();
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', boot);
+  } else {
+    boot();
+  }
+})();</script>
+</body></html>
